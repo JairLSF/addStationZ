@@ -1,5 +1,5 @@
 {
-  "name": "Data-Games-6",
+  "name": "Meu-repositório-8",
   "games": {
     "Black-Android": [
       {
@@ -857,6 +857,30 @@
         "type": "other",
         "title": "Doom:",
         "url": "https://gofile.io/d/mEg42fcV"
+      }
+    ],
+    "knuckles-chaotix": [
+      {
+        "type": "other",
+        "title": "US ROM",
+        "url": "https://pixeldrain.com/u/WbszxBhr"
+      }
+    ],
+    "sonic-free-riders": [
+      {
+        "type": "other",
+        "title": "ISO ROM",
+        "url": "https://dl.apkvision.net/sonic-free-riders/Sonic-Free-Riders-apkvision.iso"
+      }
+    ],
+    "sonic-r": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos necessários",
+          "en": "Necessary files"
+        },
+        "url": "https://archive.org/download/sonic-r.-7z_202503/Sonic%20R.7z"
       }
     ]
   },
