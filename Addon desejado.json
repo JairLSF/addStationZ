@@ -716,6 +716,19 @@
         "type": "other",
         "title": "Arquivo para instalação Dark souls",
         "url": "https://download2390.mediafire.com/ybz3ab67ztogkgD6riP3enIqYuVNXZkal1SP2MCkVnB7zZARy0L4ijWWGau-03_qo6lvzcqvfLReC5s73RHiKSZu_tmD_O10KmjMG2WA1Vmjslbm7kJmjS8UOJ979rkZODhrE81qxFZTuVrkkL35yrEH4da-MrBwLZxcK1szUr8MQQ8/ck6aumazeirabb8/DSRNative-data-apkvision.7z"
+      },
+      {
+        "type": "other",
+        "title": "Dublagem PT-BR (Substituição de arquivos)",
+        "url": "https://pixeldrain.com/u/VKWfBuZo"
+      },
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos em pasta",
+          "en": "Files in folder"
+        },
+        "url": "https://dl.apkvision.net/dark-souls-remastered/DSRNative-data-apkvision.7z"
       }
     ],
     "Castlevania-Curse-of-Darkness": [
@@ -823,6 +836,27 @@
         "type": "other",
         "title": "Game:",
         "url": "https://romsfun.com/roms/playstation-portable/god-of-war-ghost-of-sparta-160387.html"
+      }
+    ],
+    "Resident-Evil-4": [
+      {
+        "type": "other",
+        "title": "Game PT-Br:",
+        "url": "https://www.mediafire.com/file/n0radav1g1dpouz/Resident_Evil_4_Em_Portugu%25C3%25AAs_BR_%2528%2540drillyzog%2529.7z/file?action=check"
+      }
+    ],
+    "MHGU": [
+      {
+        "type": "other",
+        "title": "Dados:",
+        "url": "https://apkvision.org/games/action/monster-hunter-generations-ultimate-135441/download/v1.0.1-obb/"
+      }
+    ],
+    "Doom-2016": [
+      {
+        "type": "other",
+        "title": "Doom:",
+        "url": "https://gofile.io/d/mEg42fcV"
       }
     ]
   },
