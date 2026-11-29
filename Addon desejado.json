@@ -1,5 +1,5 @@
 {
-  "name": "Data Games 3",
+  "name": "Data-Games-6",
   "games": {
     "Black-Android": [
       {
@@ -797,6 +797,32 @@
         "type": "other",
         "title": "Pokémon PT-BR",
         "url": "https://drive.google.com/file/d/1PDJpp4PFHgpx0y5lteSkrQUYfIoJGex0/view?usp=drivesdk"
+      }
+    ],
+    "Dark-Souls-II-Scholar-of-the-First-Sin": [
+      {
+        "type": "other",
+        "title": "PART 2",
+        "url": "https://www.mediafire.com/file/iuoc84l2zi2bso9/Dark+Souls+II+-+Scholar+of+the+First+Sin+(USA,+Europe)+(En,Fr,Es,Pt)+(Disc+2).iso/file?action=check"
+      },
+      {
+        "type": "other",
+        "title": "PART 1",
+        "url": "https://www.mediafire.com/file/me5oucve334gdvm/Dark+Souls+II+-+Scholar+of+the+First+Sin+(USA,+Europe)+(En,Fr,Es,Pt)+(Disc+1).iso/file?action=check"
+      }
+    ],
+    "God-of-War-Collection": [
+      {
+        "type": "other",
+        "title": "Game:",
+        "url": "https://devuploads.com/zpf8rn1cfmg9"
+      }
+    ],
+    "ghost-of-sparta": [
+      {
+        "type": "other",
+        "title": "Game:",
+        "url": "https://romsfun.com/roms/playstation-portable/god-of-war-ghost-of-sparta-160387.html"
       }
     ]
   },
