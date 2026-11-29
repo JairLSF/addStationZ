@@ -791,6 +791,13 @@
         "title": "Arquivo para execução",
         "url": "https://dl.apkvision.net/devil-may-cry-3-special-edition/DMC-3-APKVISION.zip"
       }
+    ],
+    "pokemon-emerald": [
+      {
+        "type": "other",
+        "title": "Pokémon PT-BR",
+        "url": "https://drive.google.com/file/d/1PDJpp4PFHgpx0y5lteSkrQUYfIoJGex0/view?usp=drivesdk"
+      }
     ]
   },
   "description": "Addon data games"
