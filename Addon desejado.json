@@ -1,19 +1,7 @@
 {
   "name": "This is the part you wanted",
   "games": {
-    "alien-hominid": [
-      {
-        "type": "other",
-        "title": "Launcher + Arquivos",
-        "url": "http://boky.in/ALIENHOMINID"
-      }
-    ],
     "Black-Android": [
-      {
-        "type": "other",
-        "title": "Arquivos (dublado)",
-        "url": "http://boky.in/BLACKDUBLADOO"
-      },
       {
         "type": "other",
         "title": "Arquivos (JOGOS.txt)",
@@ -25,71 +13,11 @@
         "url": "https://gofile.io/d/uxnGNhfW"
       }
     ],
-    "call-of-duty-2": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/COD2APK"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/COD2ARQUIVOS"
-      }
-    ],
-    "call-of-duty-4": [
-      {
-        "type": "other",
-        "title": "Jogo e arquivos",
-        "url": "http://boky.in/COD4PORT"
-      }
-    ],
-    "castlevania-belmonts-curse": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/CASTLEAPK"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/CASTLEARQUIVO"
-      }
-    ],
-    "crash-team-racing": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/APKCTR27-10"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/CTRARQUIVOS"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos (alternativo)",
-        "url": "http://boky.in/CTRARQUIVOS2"
-      }
-    ],
     "cuphead": [
       {
         "type": "other",
         "title": "Link completo",
         "url": "https://gofile.io/d/HZ50Ge3Ea"
-      }
-    ],
-    "diablo-iii": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/DIABLO3APKBEL"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/DIABLO3ARQUIVOS"
       }
     ],
     "fifa-street-2012": [
@@ -322,13 +250,6 @@
         "url": "https://romspure.cc/download/prince-of-persia-the-sands-of-time-3-105798/2"
       }
     ],
-    "rayman-origins": [
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/RAYNEWLINK"
-      }
-    ],
     "sonic-unleashed": [
       {
         "type": "other",
@@ -344,18 +265,6 @@
         "type": "other",
         "title": "Arquivos (JOGOS.txt)",
         "url": "https://romsdroid.com/xbox-360/sonic-unleashed/download/1/"
-      }
-    ],
-    "super-mario-bros-wonder": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/MWONDERAPK"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/MWONDERARQUIVOS"
       }
     ],
     "Super-Mario-Sunshine": [
@@ -385,18 +294,6 @@
         "type": "other",
         "title": "Arquivos (JOGOS.txt)",
         "url": "https://steamrip.com/ultimate-spider-man-free-download/"
-      }
-    ],
-    "ultra-street-fighter-iv": [
-      {
-        "type": "other",
-        "title": "Launcher",
-        "url": "http://boky.in/APUltraS4ATT"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "http://boky.in/ZIPULTRA"
       }
     ],
     "well-dweller": [
