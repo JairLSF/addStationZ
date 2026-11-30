@@ -1101,6 +1101,25 @@
         "title": "Versão Silver: USA",
         "url": "https://romsfun.com/download/pokemon-silver-version-20267/1"
       }
+    ],
+    "LEGO-Marvel-Super-Heroes": [
+      {
+        "type": "other",
+        "title": "LMSH:Dados do jogo",
+        "url": "https://dl.xh.ax/d/55yfujp6wq2c?v=XZXJsTTv1TMLLucHfCaKVfc637d_U0-Lmskst0qhdRYN9D2M9koRzmtilaw6POqf6PON6IfM5JUQuehVZjo2fxIlLIUXi9iPWGDLgaTPi9epDppPeQa9GHDnb-wfW7DyHvem_EMEzg6TUmSjOFzrt_MiSUXVRdO1s9o5Z6s5hoMHIJ6zl2zYy8iTR5ggJahl4ppPDCW31zp4n8tv9V03aAuu5_xyQ1gM352uH3uzCXwGOKcII8GBPr2vdp_gPQ"
+      }
+    ],
+    "Pokémon-Sword-Shield": [
+      {
+        "type": "other",
+        "title": "Versão Shield: Dados",
+        "url": "https://datadock-host.site/f/GAiqihKx"
+      },
+      {
+        "type": "other",
+        "title": "Versão Sword: Dados",
+        "url": "https://datadock-host.site/f/M7DwdgQG"
+      }
     ]
   },
   "description": "Addon data games"
