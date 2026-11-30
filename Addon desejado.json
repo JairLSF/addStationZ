@@ -1,5 +1,5 @@
 {
-  "name": "Meu-repositório-8",
+  "name": "Meu-repositório",
   "games": {
     "Black-Android": [
       {
@@ -649,11 +649,6 @@
     "automobili-lamborghini": [
       {
         "type": "other",
-        "title": "US version",
-        "url": "https://wowroms.com/en/roms/nintendo-64/download-automobili-lamborghini-usa/24270.html"
-      },
-      {
-        "type": "other",
         "title": "Jogo traduzido",
         "url": "https://gofile.io/d/fdwaPH"
       }
@@ -732,6 +727,16 @@
         "type": "other",
         "title": "Game:",
         "url": "https://www.mediafire.com/file/rw4ma4stpcwhxhc/RaymanOrigins-lite.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "Addon Arquivos do Jogo",
+        "url": "https://megadb.net/bvm1mddg4vqf?pt=aTc2b3F3OU5mYS9ZQmZ5Q1B3SGNrM0JpVjFsSFNUSjJlSFV2TlZweWMyNUdkV3BUYmtFOVBRPT0%3D"
+      },
+      {
+        "type": "other",
+        "title": "Versão full",
+        "url": "https://www.mediafire.com/file/2t92ib1d9tilysn/Rayman+Origins.zip/file?action=check"
       }
     ],
     "super-mario-bros-wonder": [
@@ -802,6 +807,11 @@
         "type": "other",
         "title": "Game:",
         "url": "https://www.mediafire.com/file/8fxl9zxf2jizrkc/Celeste-FNA.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "Addons Arquivos do Jogo",
+        "url": "https://bzzhr.to/fr8u2g2cbyus"
       }
     ],
     "Call-of-Duty-Black-Ops-II": [
@@ -1015,6 +1025,81 @@
         "type": "other",
         "title": "Jogo traduzido",
         "url": "https://gofile.io/d/HD8U6M"
+      }
+    ],
+    "Call-of-Duty-Modern-Warfare-3": [
+      {
+        "type": "other",
+        "title": "ROM XBOX 360",
+        "url": "https://dl.apkvision.net/call-of-duty-modern-warfare-3/Call-of-Duty-Modern-Warfare-3-apkvision.iso"
+      }
+    ],
+    "Call-of-Duty-Modern-Warfare-2": [
+      {
+        "type": "other",
+        "title": "US ROM,",
+        "url": "https://dl.apkvision.net/call-of-duty-modern-warfare-2/Call-of-Duty-ModernWarfare-2-(USA).7z"
+      }
+    ],
+    "Call of Duty-Advanced-Warfare": [
+      {
+        "type": "other",
+        "title": "Game full",
+        "url": "https://dl.apkvision.net/call-of-duty-advanced-warfare/Call-of-Duty-Advanced-Warfare-apkvision.7z"
+      }
+    ],
+    "Contra-Legacy-of-War": [
+      {
+        "type": "other",
+        "title": "US ROM",
+        "url": "https://archive.org/download/ContraLegacyOfWar.7z/Contra%20-%20Legacy%20of%20War.7z"
+      }
+    ],
+    "wwe-smackdown-vs-raw-2011": [
+      {
+        "type": "other",
+        "title": "Data",
+        "url": "https://dl.apkvision.net/wwe-smackdown-vs-raw-2011/WWE-SmackDown-vs-Raw-2011-apkvision.zip"
+      }
+    ],
+    "The-Elder-Scrolls-IV-Oblivion": [
+      {
+        "type": "other",
+        "title": "Data",
+        "url": "https://pixeldrain.com/u/i6zGX9bN"
+      }
+    ],
+    "The-Elder-Scrolls-III-Morrowind": [
+      {
+        "type": "other",
+        "title": "Data",
+        "url": "https://drive.google.com/file/d/1p3WovpyHOoqBpL-qKpZSIiR24ofxSOS8/view?usp=sharing"
+      }
+    ],
+    "tony-hawk-s-project-8": [
+      {
+        "type": "other",
+        "title": "US, EU ROM",
+        "url": "https://archive.org/download/microsoft_xbox360_t_part2/Tony%20Hawk%27s%20Project%208%20%28USA%2C%20Europe%29.zip"
+      }
+    ],
+    "rayman-legends": [
+      {
+        "type": "other",
+        "title": "ROM Xbox 360 via romsfun",
+        "url": "https://romsfun.com/download/rayman-legends-3-34931/1"
+      }
+    ],
+    "pokemon-gold-silver": [
+      {
+        "type": "other",
+        "title": "Versão Gold: USA e europa",
+        "url": "https://romsfun.com/download/pokemon-gold-version-20264/1"
+      },
+      {
+        "type": "other",
+        "title": "Versão Silver: USA",
+        "url": "https://romsfun.com/download/pokemon-silver-version-20267/1"
       }
     ]
   },
