@@ -1333,11 +1333,23 @@
         "url": "https://romsfun.com/download/super-mario-land-2-6-golden-coins-49391/2"
       }
     ],
+    "Final-Fantasy-IX-(2000)": [
+      {
+        "type": "other",
+        "title": "Dados do jogo+PT BR",
+        "url": "https://www.mediafire.com/file/5fyhf0un0kewif8/FF9_APK%252BOBB_PT-BR.rar/file?action=check"
+      }
+    ],
     "Hollow-Knight-Silksong": [
       {
         "type": "other",
         "title": "APK full Mod Menu",
         "url": "https://dl.apkvision.org/hollow-knight-silksong/Silksong-v1.2.0-mod-menu-apkvision.apk"
+      },
+      {
+        "type": "other",
+        "title": "Dados do jogo",
+        "url": "https://gofile.io/d/gagmgk"
       }
     ],
     "Mario-3D-World": [
@@ -1345,6 +1357,46 @@
         "type": "other",
         "title": "Dados do jogo(Mediafire)",
         "url": "https://www.mediafire.com/file/kcnxvsu1m1yqmh3/SUPER_MARIO_3D_WORLD_%255BGame%255D_%255B0005000010145d00%255D.rar/file?action=check"
+      }
+    ],
+    "pokemon-red-blue": [
+      {
+        "type": "translation",
+        "title": "RED+Dados do jogo+tradução PT-BR",
+        "url": "https://www.mediafire.com/file/g6o3gv8m40mncox/Pokemon_Red_%255BPT-BR%255D.gb/file"
+      },
+      {
+        "type": "other",
+        "title": "GREEN: USA E EUROPA",
+        "url": "https://romsfun.com/download/pokemon-green-2-49855/4"
+      }
+    ],
+    "nfs-underground-2": [
+      {
+        "type": "translation",
+        "title": "Dados do Jogo+PT-BR",
+        "url": "https://www.mediafire.com/file/qnigz79j15gmjlc/Need_for_Speed_-_Underground_2.zip/file?action=check"
+      }
+    ],
+    "final-fantasy-tactics-advance": [
+      {
+        "type": "other",
+        "title": "Dados do jogo(USA)",
+        "url": "https://romsfun.com/download/final-fantasy-tactics-advance-3189/4"
+      }
+    ],
+    "Lightning-Returns-Final-Fantasy-XIII": [
+      {
+        "type": "other",
+        "title": "Dados do jogo(USA)",
+        "url": "https://coolrom.com/roms/xbox360/72676/Final_Fantasy_XIII_-_Lightning_Returns_(USA,_Japan).php"
+      }
+    ],
+    "pokemon-snap": [
+      {
+        "type": "other",
+        "title": "Dados do Jogo(USA)",
+        "url": "https://romsfun.com/download/pokemon-snap-pocket-monsters-snap-9865/9"
       }
     ]
   },
