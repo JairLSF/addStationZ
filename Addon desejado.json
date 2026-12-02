@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio.json",
+  "name": "meu_repositorio-15.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -534,6 +534,11 @@
         "type": "other",
         "title": "Super Mario World Remastered Plus",
         "url": "https://www.mediafire.com/file/vjx3gvx2145g3g7"
+      },
+      {
+        "type": "other",
+        "title": "Dados do Jogo(USA)",
+        "url": "https://romsfun.com/download/super-mario-world-v1-0-7171/3"
       }
     ],
     "Simpsons-Hit-And-Run": [
@@ -889,6 +894,11 @@
           "en": "Necessary files"
         },
         "url": "https://archive.org/download/sonic-r.-7z_202503/Sonic%20R.7z"
+      },
+      {
+        "type": "other",
+        "title": "SONIC R",
+        "url": "https://www.mediafire.com/file/oxghe9efwwgce3i/aRchivos-necesarios.zip/file"
       }
     ],
     "zelda-the-minish-cap": [
@@ -917,6 +927,11 @@
         "type": "other",
         "title": "Jogo traduzido",
         "url": "https://gofile.io/d/6ud66u"
+      },
+      {
+        "type": "other",
+        "title": "BANJO & KAZZOIE",
+        "url": "https://romsfun.com/download/banjo-kazooie-banjo-to-kazooie-no-daibouken-9623"
       }
     ],
     "Super-Mario-64": [
@@ -1284,6 +1299,11 @@
         "type": "other",
         "title": "GREEN: USA E EUROPA",
         "url": "https://romsfun.com/download/pokemon-green-2-49855/4"
+      },
+      {
+        "type": "other",
+        "title": "Dados Blue USA",
+        "url": "https://romsfun.com/download/pokemon-blue-version-49495/1"
       }
     ],
     "nfs-underground-2": [
@@ -1383,6 +1403,182 @@
         "type": "other",
         "title": "(PS2) Super Dragon Ball Z",
         "url": "https://romsfun.com/download/super-dragon-ball-z-89854/4"
+      }
+    ],
+    "Fallout-2": [
+      {
+        "type": "other",
+        "title": "Dados do Jogo",
+        "url": "https://steamrip.com/fallout-2-a-post-nuclear-role-playing-game-free-download/"
+      }
+    ],
+    "final-fantasy-vii": [
+      {
+        "type": "other",
+        "title": "Dados do jogo",
+        "url": "https://www.mediafire.com/file/ritxvvjdyk1iwot/FF7_APK%252BOBB_PT-BR.rar/file?action=check"
+      }
+    ],
+    "Final-Fantasy-VIII": [
+      {
+        "type": "other",
+        "title": "Dados do jogo",
+        "url": "https://www.mediafire.com/file/b9wz0548h25k7q5/FF8_APK%252BOBB_PT-BR.rar/file?action=check"
+      }
+    ],
+    "LEGO-Batman-The-Videogame": [
+      {
+        "type": "other",
+        "title": "Dados do jogo",
+        "url": "https://steamrip.com/lego-batman-the-videogame-free-download-1l/"
+      }
+    ],
+    "Mario-Party-4": [
+      {
+        "type": "other",
+        "title": "Rom",
+        "url": "https://romsfun.com/download/mario-party-4-28014/6"
+      },
+      {
+        "type": "other",
+        "title": "Rom Rev 2",
+        "url": "https://romsfun.com/download/mario-party-4-28014/1"
+      }
+    ],
+    "Mario-Party-6": [
+      {
+        "type": "other",
+        "title": "Rom",
+        "url": "https://romsfun.com/download/mario-party-6-2-28149/3"
+      }
+    ],
+    "pokemon-fulldex": [
+      {
+        "type": "translation",
+        "title": "(Fire Red:GBA) Tradução Pt-br+dados",
+        "url": "https://www.mediafire.com/file/zpurbvyoy2qg5wn/Pokemons+Fire+red+definitivo.gba/file"
+      },
+      {
+        "type": "other",
+        "title": "(Emerald:GBA) Dados",
+        "url": "https://www.mediafire.com/file/tua538o45zn7am8/Pokemon+Esmeralda+(BR)+(1).gba/file"
+      },
+      {
+        "type": "other",
+        "title": "(Leaf Green:GBA) Dados",
+        "url": "https://www.mediafire.com/file/bhzcy400dy8r5it/Pokemon_-_LeafGreen_Version_%2528USA%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(Ruby:GBA) Dados",
+        "url": "https://www.mediafire.com/file/912mewlyieqqd6k/Pokemon_-_Ruby_Version_%2528USA%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(Heartgold:NDS) Dados[use o brave]",
+        "url": "https://romsfun.com/download/pokemon-heartgold-soulsilver-2010-8/6"
+      },
+      {
+        "type": "other",
+        "title": "(Soulsilver:NDS) Dados[use o brave]",
+        "url": "https://romsfun.com/download/pokemon-heartgold-soulsilver-2010-8/12"
+      },
+      {
+        "type": "other",
+        "title": "(Sapphire:GBA) dados",
+        "url": "https://www.mediafire.com/file/fvc7fc7dduecusb/Pokemon_-_Sapphire_Version%2528Rev_1%2529%2528USA%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(Platinum:NDS) Dados",
+        "url": "https://romsfun.com/download/pokemon-platinum-1910/3"
+      },
+      {
+        "type": "other",
+        "title": "(Black:NDS) dados",
+        "url": "https://romsfun.com/download/pokemon-black-version-118804/1"
+      },
+      {
+        "type": "other",
+        "title": "(Black 2:NDS) dados",
+        "url": "https://romsfun.com/download/pokemon-black-version-2-118806/1"
+      },
+      {
+        "type": "other",
+        "title": "(White:NDS): Dados",
+        "url": "https://romsfun.com/download/pokemon-white-version-118872/1"
+      },
+      {
+        "type": "other",
+        "title": "(White 2:NDS) dados",
+        "url": "https://romsfun.com/download/pokemon-white-version-2-118874/1"
+      },
+      {
+        "type": "other",
+        "title": "(Diamond:NDS) dados",
+        "url": "https://romsfun.com/download/pokemon-diamond-pearl-2057/1"
+      },
+      {
+        "type": "other",
+        "title": "(Pearl:NDS) Dados",
+        "url": "https://romsfun.com/download/pokemon-diamond-pearl-2057/6"
+      },
+      {
+        "type": "other",
+        "title": "(Alpha Sapphiare:3DS) dados",
+        "url": "https://romsfun.com/download/pokemon-alpha-sapphire-42784/5"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Y:3DS) Dados",
+        "url": "https://romsfun.com/download/pokmon-y-81435/13"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Sun:3DS) Dados",
+        "url": "https://romsfun.com/download/pokemon-sun-42787/5"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Ultra Sun:3DS) dados",
+        "url": "https://romsfun.com/download/pokemon-ultra-sun-43038/5"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Moon:3DS) dados",
+        "url": "https://romsfun.com/download/pokemon-moon-82389/5"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Ultra Moon:3DS) Dados",
+        "url": "https://romsfun.com/download/pokemon-ultra-moon-62537/5"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon X:3DS) dados",
+        "url": "https://romsfun.com/download/pokemon-x-and-y-45831/11"
+      },
+      {
+        "type": "other",
+        "title": "(Pokémon Omega Ruby:3DS) Dados",
+        "url": "https://romsfun.com/download/pokemon-omega-ruby-and-alpha-sapphire-45834/5"
+      }
+    ],
+    "Pokémon-Legends-Arceus": [
+      {
+        "type": "other",
+        "title": "Arquivos adicionais",
+        "url": "https://www.mediafire.com/file/twqbewv8pber7q3/Arceus_Patch_By_Berlin1.rar/file?dkey=1ald20uev9q&r=761"
+      },
+      {
+        "type": "other",
+        "title": "Rom",
+        "url": "https://dfile.kwplay.com.br/?exp=1796171317&u=33627&v=3&tid=IQRgoec11LwUIsb01EQyqg&sig=ZDg61pkImVXBYHH2SSdkhQmtUWSSTlM9ySuLv-147nY&c=eyJsaW5rIjoiaHR0cHM6Ly9zYXZlZGx5Lm5ldC9mL2UyMjJmYjllIiwiZm4iOiJQb2tlbW9uIExlZ2VuZHMgQXJjZXVzLnJhciIsInByb3YiOiJkZmlsZSIsImVtYWlsIjoibWVzc2luZXltYXIxMGdvYXRAZ21haWwuY29tIn0&lang=pt"
+      },
+      {
+        "type": "other",
+        "title": "Atualização",
+        "url": "https://jp.kwplay.com.br/drive-osaka/war12server/lib?exp=1796171648&u=33627&v=3&tid=tTcQiMVCXTDpuEOnBQBefg&sig=LudXt6DNjRSeN8XOKm5KI8g55pZcRmoX78mh1KbkoUY&c=eyJmaWQiOiIxTHViUkFCSXFYV2tPZEhqTFFnUFhyYWJ3ZWxvdVpnd2oiLCJmbiI6IlBva2Vtb24gTGVnZW5kcyBBcmNldXMgVVBEQVRFIHYxLjEuMS5yYXIiLCJwcm92IjoiZHJpdmUiLCJlbWFpbCI6Im1lc3NpbmV5bWFyMTBnb2F0QGdtYWlsLmNvbSJ9"
       }
     ]
   },
