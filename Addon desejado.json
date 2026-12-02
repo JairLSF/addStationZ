@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositorio_30-do_barulho.json",
+  "name": "nosso_repositorio_32-do_barulho.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -1637,6 +1637,20 @@
         "type": "other",
         "title": "APK full",
         "url": "https://dl.apkvision.org/hollow-knight-silksong/Silksong-v1.2.0-mod-menu-apkvision.apk"
+      }
+    ],
+    "Midnight-Club-3-DUB": [
+      {
+        "type": "other",
+        "title": "Rom[Clique no Download rápido]",
+        "url": "https://coolrom.com/roms/xbox/76933/Midnight_Club_3_-_DUB_Edition_Remix_(Europe).php"
+      }
+    ],
+    "midnight-club-los-angeles": [
+      {
+        "type": "other",
+        "title": "Dados do Jogo: Complete edition",
+        "url": "https://coolrom.com/roms/xbox360/73112/Midnight_Club_-_Los_Angeles_-_Complete_Edition.php"
       }
     ]
   },
