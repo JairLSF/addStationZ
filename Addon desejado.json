@@ -528,13 +528,11 @@
     "donkey-kong-64": [
       {
         "type": "other",
-        "title": "Game",
-        "url": "https://www.mediafire.com/file/qc6q4mmaz7cusb4"
-      },
-      {
-        "type": "other",
-        "title": "Jogo traduzido",
-        "url": "https://gofile.io/d/HmMXhLdH"
+        "title": {
+          "pt": "US ROM (versão correta)",
+          "en": "US ROM (correct version)"
+        },
+        "url": "https://www.romspedia.com/roms/nintendo-64/donkey-kong-64-usa/download?speed=fast"
       }
     ],
     "god-hand": [
