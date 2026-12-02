@@ -567,8 +567,11 @@
     "Simpsons-Hit-And-Run": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/e8pf6iv1lljytji"
+        "title": {
+          "pt": "APK (Dados baixados dentro do game)",
+          "en": "APK (Data downloaded within the game)"
+        },
+        "url": "https://dl.apkvision.org/the-simpsons-hit-and-run/Simpsons-v1.0.9-full-apkvision.apk"
       }
     ],
     "need-for-speed-iii-hot-pursuit": [
