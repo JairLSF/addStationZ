@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio-15.json",
+  "name": "meu_repositorio-25.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -484,6 +484,16 @@
         "type": "other",
         "title": "Prodkeys",
         "url": "https://prodkeys.net/eden-prod-keys-update-7/"
+      },
+      {
+        "type": "other",
+        "title": "ZELDA OCARINA OF TIME PT BR BÔNUS MASTER QUEST",
+        "url": "https://gofile.io/d/kUax9Q76"
+      },
+      {
+        "type": "other",
+        "title": "ZELDA OCARINA OF TIME CLÁSSICO INGLÊS ORIGINAL",
+        "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-ocarina-of-time/"
       }
     ],
     "zelda-majoras-mask": [
@@ -496,6 +506,11 @@
         "type": "other",
         "title": "Jogo traduzido",
         "url": "https://gofile.io/d/wqAX8J"
+      },
+      {
+        "type": "other",
+        "title": "ROM EM INGLÊS",
+        "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-majoras-mask/"
       }
     ],
     "donkey-kong-bananza": [
@@ -532,13 +547,16 @@
     "super-mario-world": [
       {
         "type": "other",
-        "title": "Super Mario World Remastered Plus",
-        "url": "https://www.mediafire.com/file/vjx3gvx2145g3g7"
+        "title": "Dados do Jogo(USA)",
+        "url": "https://romsfun.com/download/super-mario-world-v1-0-7171/3"
       },
       {
         "type": "other",
-        "title": "Dados do Jogo(USA)",
-        "url": "https://romsfun.com/download/super-mario-world-v1-0-7171/3"
+        "title": {
+          "pt": "Remasterizado versão",
+          "en": "Remastered version"
+        },
+        "url": "https://gofile.io/d/UmhoAhhd"
       }
     ],
     "Simpsons-Hit-And-Run": [
@@ -697,17 +715,17 @@
     "Downhill-Domination": [
       {
         "type": "other",
-        "title": "Game",
+        "title": "Game (CoolROM)",
         "url": "https://coolrom.com/roms/ps2/41557/Downhill_Domination.php"
       },
       {
         "type": "other",
-        "title": "Arquivo para execução",
+        "title": "Arquivo para execução (GoFile)",
         "url": "https://gofile.io/d/e9v2Yrhp"
       },
       {
         "type": "other",
-        "title": "Link do jogo",
+        "title": "Link do jogo (RomsGames)",
         "url": "https://www.romsgames.net/playstation-2-rom-downhill-domination/"
       }
     ],
@@ -993,7 +1011,7 @@
     "Call-of-Duty-Modern-Warfare-2": [
       {
         "type": "other",
-        "title": "US ROM,",
+        "title": "US ROM",
         "url": "https://dl.apkvision.net/call-of-duty-modern-warfare-2/Call-of-Duty-ModernWarfare-2-(USA).7z"
       }
     ],
@@ -1044,6 +1062,16 @@
         "type": "other",
         "title": "LMSH:Dados do jogo",
         "url": "https://www.mediafire.com/file/sw8e0kj0lmcd807/LEGO_Marvel_Super_Heroes.rar/file?action=check"
+      },
+      {
+        "type": "other",
+        "title": "DLL NECESSÁRIOS 1",
+        "url": "https://pt.dll-files.com/download/0c20f567e2e586f6bcf3f0ce3ae64aab/d3dcompiler_43.dll.html?c=Mm1ERlVldExoNXRWSVJGem8rZ0xXUT09"
+      },
+      {
+        "type": "other",
+        "title": "DLL NECESSÁRIOS 2",
+        "url": "https://pt.dll-files.com/download/19cee087813611b42b81a9766564265e/d3dx9_43.dll.html?c=dGx0bDN6RlVDdFRtZ2ZDTDJoc0tvQT09"
       }
     ],
     "pokemon-gold-silver": [
@@ -1090,6 +1118,16 @@
         "type": "other",
         "title": "Versão Shield: Update",
         "url": "https://datadock-host.site/f/dvoHrA5h"
+      },
+      {
+        "type": "other",
+        "title": "Sword:dlcs+base+atualizações",
+        "url": "https://dfile.kwplay.com.br/?exp=1796177953&u=33627&v=3&tid=2reAGIw-69EJy6TqDI30mA&sig=K9Q612TIr_BLiTphSZ3-_m_QmOZrIKmv0EvRgAEdoyg&c=eyJsaW5rIjoiaHR0cHM6Ly9zYXZlZGx5Lm5ldC9mL2RlYnByeXlrIiwiZm4iOiJQb2tlbW9uIFN3b3JkIFtKT0dPIEJBU0UgKyBVUERBVEUgKyBETENzXS54Y2kiLCJwcm92IjoiZGZpbGUiLCJlbWFpbCI6Im1lc3NpbmV5bWFyMTBnb2F0QGdtYWlsLmNvbSJ9&lang=pt"
+      },
+      {
+        "type": "other",
+        "title": "Shield+dlc+base+atualizações",
+        "url": "https://dfile.kwplay.com.br/?exp=1796178157&u=33627&v=3&tid=sm388kC5X2sTCrkdTVDuJw&sig=JiYftbDOW8FS-7Y-dJnobGCfEwtgLKHyw2prfOwuHAA&c=eyJsaW5rIjoiaHR0cHM6Ly9zYXZlZGx5Lm5ldC9mL2NzOGFuZHBlIiwiZm4iOiJQb2tlbW9uIFNoaWVsZCBbSm9nbyBCYXNlICsgVXBkYXRlIHYxLjMuMiArIERMQ3NdLnhjaSIsInByb3YiOiJkZmlsZSIsImVtYWlsIjoibWVzc2luZXltYXIxMGdvYXRAZ21haWwuY29tIn0&lang=pt"
       }
     ],
     "asuras-wrath": [
@@ -1579,6 +1617,18 @@
         "type": "other",
         "title": "Atualização",
         "url": "https://jp.kwplay.com.br/drive-osaka/war12server/lib?exp=1796171648&u=33627&v=3&tid=tTcQiMVCXTDpuEOnBQBefg&sig=LudXt6DNjRSeN8XOKm5KI8g55pZcRmoX78mh1KbkoUY&c=eyJmaWQiOiIxTHViUkFCSXFYV2tPZEhqTFFnUFhyYWJ3ZWxvdVpnd2oiLCJmbiI6IlBva2Vtb24gTGVnZW5kcyBBcmNldXMgVVBEQVRFIHYxLjEuMS5yYXIiLCJwcm92IjoiZHJpdmUiLCJlbWFpbCI6Im1lc3NpbmV5bWFyMTBnb2F0QGdtYWlsLmNvbSJ9"
+      }
+    ],
+    "naughty-bear": [
+      {
+        "type": "other",
+        "title": "Game base",
+        "url": "https://www.mediafire.com/file/4qkdngl2r6fmccc/N_B%25E2%2582%25AC%25E2%2588%2586%25E2%2582%25B9_G_%25E2%2582%25ACD%25C2%25A1T%25C2%25A1%25E2%2588%2585%25E2%2581%25BF_%2528TriploPlayBR%2529.rar/file"
+      },
+      {
+        "type": "other",
+        "title": "DLC",
+        "url": "https://archive.org/download/msx360gcdlc/Naughty.Bear.DLC.RF.X360-ZTM.rar"
       }
     ]
   },
