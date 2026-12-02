@@ -168,7 +168,10 @@
     "Naruto-Storm-2": [
       {
         "type": "other",
-        "title": "Arquivos",
+        "title": {
+          "pt": "TriploPlayBR é a senha",
+          "en": "TriploPlayBR is password"
+        },
         "url": "https://www.mediafire.com/file/hu32eishk8otiej/Naruto_Storm_2_PT-BR_-_TokyoGames.rar/file"
       },
       {
@@ -185,7 +188,10 @@
     "Naruto-Storm-Generations": [
       {
         "type": "other",
-        "title": "Arquivos",
+        "title": {
+          "pt": "TriploPlayBR é a senha",
+          "en": "TriploPlayBR is password"
+        },
         "url": "https://www.mediafire.com/file/ejecqhn3oveq5jy/Naruto+Storm+Generations+[X360]+PT-BR+TokyoGames.zip/file"
       }
     ],
