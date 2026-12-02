@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositorio_30-do_barulho,,.json",
+  "name": "nosso_repositorio_30-do_barulho.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -607,13 +607,6 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://www.mediafire.com/file/2c4pq375y3haqqd"
-      }
-    ],
-    "Midnight-Club-3-DUB": [
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/pp5m5g097bttqtt"
       }
     ],
     "burnout-revenge": [
@@ -1277,13 +1270,6 @@
         "url": "https://coolrom.com/roms/xbox360/72112/Gears_of_War_3_(World).php"
       }
     ],
-    "midnight-club-los-angeles": [
-      {
-        "type": "other",
-        "title": "Dados do Jogo: Complete edition",
-        "url": "https://coolrom.com/roms/xbox360/73112/Midnight_Club_-_Los_Angeles_-_Complete_Edition.php"
-      }
-    ],
     "Skate-3": [
       {
         "type": "other",
@@ -1644,6 +1630,13 @@
         "type": "other",
         "title": "UPDATE",
         "url": "https://datadock-host.site/f/RaMEr0F1"
+      }
+    ],
+    "Hollow-Knight-Silksong": [
+      {
+        "type": "other",
+        "title": "APK full",
+        "url": "https://dl.apkvision.org/hollow-knight-silksong/Silksong-v1.2.0-mod-menu-apkvision.apk"
       }
     ]
   },
