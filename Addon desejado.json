@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio-25-fix.json",
+  "name": "meu_repositorio-26.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -252,13 +252,6 @@
         "url": "https://gofile.io/d/haSvSn"
       }
     ],
-    "ultimate-spider-man": [
-      {
-        "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/ultimate-spider-man-free-download/"
-      }
-    ],
     "well-dweller": [
       {
         "type": "other",
@@ -392,13 +385,6 @@
         "url": "https://gofile.io/d/TwYhbx7F"
       }
     ],
-    "Garry's-Mod": [
-      {
-        "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/garrys-mod-free-download-2f/"
-      }
-    ],
     "persona-5": [
       {
         "type": "other",
@@ -528,6 +514,16 @@
     "donkey-kong-64": [
       {
         "type": "other",
+        "title": "Game",
+        "url": "https://www.mediafire.com/file/qc6q4mmaz7cusb4"
+      },
+      {
+        "type": "other",
+        "title": "Jogo traduzido",
+        "url": "https://gofile.io/d/HmMXhLdH"
+      },
+      {
+        "type": "other",
         "title": {
           "pt": "US ROM (versão correta)",
           "en": "US ROM (correct version)"
@@ -543,6 +539,11 @@
       }
     ],
     "super-mario-world": [
+      {
+        "type": "other",
+        "title": "Super Mario World Remastered Plus",
+        "url": "https://www.mediafire.com/file/vjx3gvx2145g3g7"
+      },
       {
         "type": "other",
         "title": "Dados do Jogo(USA)",
@@ -713,17 +714,17 @@
     "Downhill-Domination": [
       {
         "type": "other",
-        "title": "Game (CoolROM)",
+        "title": "Game",
         "url": "https://coolrom.com/roms/ps2/41557/Downhill_Domination.php"
       },
       {
         "type": "other",
-        "title": "Arquivo para execução (GoFile)",
+        "title": "Arquivo para execução",
         "url": "https://gofile.io/d/e9v2Yrhp"
       },
       {
         "type": "other",
-        "title": "Link do jogo (RomsGames)",
+        "title": "Link do jogo",
         "url": "https://www.romsgames.net/playstation-2-rom-downhill-domination/"
       }
     ],
@@ -1018,6 +1019,16 @@
         "type": "other",
         "title": "Game full",
         "url": "https://dl.apkvision.net/call-of-duty-advanced-warfare/Call-of-Duty-Advanced-Warfare-apkvision.7z"
+      },
+      {
+        "type": "other",
+        "title": "Disc 1. Dados",
+        "url": "https://coolrom.com/roms/xbox360/72430/Call_Of_Duty_-_Advanced_Warfare_(USA,_Europe)_(Disc_1).php"
+      },
+      {
+        "type": "other",
+        "title": "Disc 2. Dados",
+        "url": "https://coolrom.com/roms/xbox360/72427/Call_of_Duty_-_Advanced_Warfare_(Disc_2).php"
       }
     ],
     "Contra-Legacy-of-War": [
@@ -1119,6 +1130,16 @@
       },
       {
         "type": "other",
+        "title": "Prod Keys",
+        "url": "https://drive.google.com/file/d/1LaKWBYHy9bes0HBwpv68cFHck0TQi6VN/view"
+      },
+      {
+        "type": "other",
+        "title": "Versão Shield: DLCs",
+        "url": "https://share.zip/file/19916e1b-21e4-40e7-bf66-2e004340b8f1"
+      },
+      {
+        "type": "other",
         "title": "Sword:dlcs+base+atualizações",
         "url": "https://dfile.kwplay.com.br/?exp=1796177953&u=33627&v=3&tid=2reAGIw-69EJy6TqDI30mA&sig=K9Q612TIr_BLiTphSZ3-_m_QmOZrIKmv0EvRgAEdoyg&c=eyJsaW5rIjoiaHR0cHM6Ly9zYXZlZGx5Lm5ldC9mL2RlYnByeXlrIiwiZm4iOiJQb2tlbW9uIFN3b3JkIFtKT0dPIEJBU0UgKyBVUERBVEUgKyBETENzXS54Y2kiLCJwcm92IjoiZGZpbGUiLCJlbWFpbCI6Im1lc3NpbmV5bWFyMTBnb2F0QGdtYWlsLmNvbSJ9&lang=pt"
       },
@@ -1189,13 +1210,6 @@
         "type": "other",
         "title": "Dados do jogo(GoG)",
         "url": "https://www.mediafire.com/file/v5399c8zqa359tv/ShovelKnight-GOG.zip/file"
-      }
-    ],
-    "Megabonk": [
-      {
-        "type": "other",
-        "title": "Game Full",
-        "url": "https://www.mediafire.com/file/zlb9uig3s5w6kr5/Megabonk-SteamRIP.com.rar/file"
       }
     ],
     "rainworld": [
@@ -1333,13 +1347,13 @@
       },
       {
         "type": "other",
-        "title": "GREEN: USA E EUROPA",
-        "url": "https://romsfun.com/download/pokemon-green-2-49855/4"
+        "title": "Dados Blue USA",
+        "url": "https://romsfun.com/download/pokemon-blue-version-49495/1"
       },
       {
         "type": "other",
-        "title": "Dados Blue USA",
-        "url": "https://romsfun.com/download/pokemon-blue-version-49495/1"
+        "title": "GREEN: USA E EUROPA",
+        "url": "https://romsfun.com/download/pokemon-green-2-49855/4"
       }
     ],
     "nfs-underground-2": [
@@ -1441,13 +1455,6 @@
         "url": "https://romsfun.com/download/super-dragon-ball-z-89854/4"
       }
     ],
-    "Fallout-2": [
-      {
-        "type": "other",
-        "title": "Dados do Jogo",
-        "url": "https://steamrip.com/fallout-2-a-post-nuclear-role-playing-game-free-download/"
-      }
-    ],
     "final-fantasy-vii": [
       {
         "type": "other",
@@ -1460,13 +1467,6 @@
         "type": "other",
         "title": "Dados do jogo",
         "url": "https://www.mediafire.com/file/b9wz0548h25k7q5/FF8_APK%252BOBB_PT-BR.rar/file?action=check"
-      }
-    ],
-    "LEGO-Batman-The-Videogame": [
-      {
-        "type": "other",
-        "title": "Dados do jogo",
-        "url": "https://steamrip.com/lego-batman-the-videogame-free-download-1l/"
       }
     ],
     "Mario-Party-4": [
@@ -1629,7 +1629,7 @@
         "url": "https://archive.org/download/msx360gcdlc/Naughty.Bear.DLC.RF.X360-ZTM.rar"
       }
     ],
-    "resident-evil-6": [
+    "Resident-Evil-6": [
       {
         "type": "other",
         "title": {
