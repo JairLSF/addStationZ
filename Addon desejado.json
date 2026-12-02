@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio-25.json",
+  "name": "meu_repositorio-25-fix.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -525,14 +525,14 @@
         "url": "https://www.mediafire.com/file/ko21ientnbselu0"
       }
     ],
-    "resident-evil-6": [
+    "donkey-kong-64": [
       {
         "type": "other",
         "title": {
-          "pt": "US ROM",
-          "en": "US ROM"
+          "pt": "US ROM (versão correta)",
+          "en": "US ROM (correct version)"
         },
-        "url": "https://linkcuy.com/download/?id=1021"
+        "url": "https://www.romspedia.com/roms/nintendo-64/donkey-kong-64-usa/download?speed=fast"
       }
     ],
     "god-hand": [
@@ -1627,6 +1627,16 @@
         "type": "other",
         "title": "DLC",
         "url": "https://archive.org/download/msx360gcdlc/Naughty.Bear.DLC.RF.X360-ZTM.rar"
+      }
+    ],
+    "resident-evil-6": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "US ROM",
+          "en": "US ROM"
+        },
+        "url": "https://linkcuy.com/download/?id=1021"
       }
     ]
   },
