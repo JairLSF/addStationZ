@@ -1,12 +1,7 @@
 {
-  "name": "nosso_repositorio_3🦆-do_barulho.json",
+  "name": "nosso_repositorio_36-do_barulho.json",
   "games": {
     "Zelda-Wind-Waker": [
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://vimm.net/vault/128041"
-      },
       {
         "type": "other",
         "title": "Arquivos necessários adicionais",
@@ -287,6 +282,11 @@
         "type": "other",
         "title": "prod.keys separadas",
         "url": "https://prodkeys.net/eden-prod-keys-update-6/"
+      },
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://drive.dlarchive.my.id/dl/?id=tbd4uod8434708"
       }
     ],
     "Naruto-Storm-3-Full-Burst": [
@@ -1038,6 +1038,11 @@
         "type": "other",
         "title": "US ROM",
         "url": "https://archive.org/download/ContraLegacyOfWar.7z/Contra%20-%20Legacy%20of%20War.7z"
+      },
+      {
+        "type": "other",
+        "title": "GAME",
+        "url": "https://coolrom.com/roms/psx/39006/Contra_-_Legacy_of_War.php"
       }
     ],
     "wwe-smackdown-vs-raw-2011": [
@@ -1045,6 +1050,11 @@
         "type": "other",
         "title": "Data",
         "url": "https://dl.apkvision.net/wwe-smackdown-vs-raw-2011/WWE-SmackDown-vs-Raw-2011-apkvision.zip"
+      },
+      {
+        "type": "other",
+        "title": "Data",
+        "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
       }
     ],
     "The-Elder-Scrolls-IV-Oblivion": [
@@ -1174,6 +1184,11 @@
         "type": "other",
         "title": "Dados do Jogo",
         "url": "https://dl.xh.ax/d/071u3qoaaqgh?v=arXXycN-Q76ygyatWZFDL-OmfdMzRCvYdzQMujBRqRscSHl9Fw-hYlztI9bY0yDmxwom3ShIqnM9FuPoqvivtqKJu_y-Lbp98OIiVUNLv99VSUQ5C1wlnUl2kIQkicot6Gq_IncpqosFg44ZDuDgrh18uutt90xf-DkmZeTxKI-ewEnLd4FDLlXy_j361tQap43jr-aFimBpoE2rH-A"
+      },
+      {
+        "type": "other",
+        "title": "Dados do Jogo",
+        "url": "https://gofile.io/d/QxNafKpy"
       }
     ],
     "burnout-3-takedown": [
@@ -1649,6 +1664,11 @@
         "type": "other",
         "title": "Rom Midnight",
         "url": "https://apkvision.org/games/midnight-club-3-dub-edition-remix-135325/download/v0.2.0-obb/"
+      },
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://www.mediafire.com/file/pp5m5g097bttqtt"
       }
     ],
     "midnight-club-los-angeles": [
@@ -1658,7 +1678,7 @@
         "url": "https://coolrom.com/roms/xbox360/73112/Midnight_Club_-_Los_Angeles_-_Complete_Edition.php"
       }
     ],
-    "gran-turismo-2": [
+    "Gran-Turismo-2": [
       {
         "type": "other",
         "title": "Game Europa Disc 1",
@@ -1670,7 +1690,7 @@
         "url": "https://coolrom.com/roms/psx/67708/Gran_Turismo_2_(Europe)_(Disc_2)_(Gran_Turismo_Mode_Disc).php"
       }
     ],
-    "gran-turismo-4": [
+    "Gran-turismo-4": [
       {
         "type": "other",
         "title": "Game USA",
@@ -1687,28 +1707,28 @@
         "url": "https://www.mediafire.com/file/wn7ik7r9r8qj575/Bios+Ps2.zip/file"
       }
     ],
-    "pes-5": [
+    "PES-5": [
       {
         "type": "other",
         "title": "Game Europa",
         "url": "https://coolrom.com/roms/xbox/77108/Pro_Evolution_Soccer_5_(Europe).php"
       }
     ],
-    "pes-6": [
+    "PES-6": [
       {
         "type": "other",
         "title": "Game Europa",
         "url": "https://coolrom.com/roms/psp/47465/Pro_Evolution_Soccer_6_(Europe).php"
       }
     ],
-    "gran-turismo-3": [
+    "Gran-Turismo-3": [
       {
         "type": "other",
         "title": "Game",
         "url": "https://coolrom.com/roms/ps2/70253/Gran_Turismo_3_-_A-spec_(Europe,_Australia)_(En,Fr,De,Es,It).php"
       }
     ],
-    "pro-evolution-soccer-2018": [
+    "Pro-Evolution-Soccer-2018": [
       {
         "type": "other",
         "title": "Game Europa",
@@ -1722,7 +1742,7 @@
         "url": "https://www.mediafire.com/file/kn4ycjp46x61eao/Megabonk_Data.zip/file"
       }
     ],
-    "persona-4-golden": [
+    "Persona-4-Golden": [
       {
         "type": "other",
         "title": "Game Base",
@@ -1739,7 +1759,7 @@
         "url": "https://www.mediafire.com/file/3nymqw2vyynn2d8/title.keys/file"
       }
     ],
-    "diablo-3": [
+    "Diablo-3": [
       {
         "type": "other",
         "title": "Atualização",
@@ -1754,6 +1774,20 @@
         "type": "other",
         "title": "Game",
         "url": "https://drive.dlarchive.my.id/dl/?id=td5kz128306499"
+      }
+    ],
+    "ultra-street-fighter-iv": [
+      {
+        "type": "other",
+        "title": "GAME",
+        "url": "https://www.mediafire.com/file/zyka5wqfw5988wz/USFIV-android.zip/file?action=check"
+      }
+    ],
+    "the-dishwasher-dead-samurai": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://www.mediafire.com/file/0agrfaehpx29dn0/Dishwasher,+The+-+Dead+Samurai+(World)+(XBLA).zip/file"
       }
     ]
   },
