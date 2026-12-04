@@ -1825,6 +1825,20 @@
         "title": "Game e senha:elenemigos.com",
         "url": "https://filekeeper.net/download"
       }
+    ],
+    "Metal-Gear-Solid-2-HD": [
+      {
+        "type": "other",
+        "title": "Obbs",
+        "url": "https://archive.org/download/mgs-2-hd/MGS2HD.rar"
+      }
+    ],
+    "Banished": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://download131.uploadhaven.com/1/application/zip/XZasyPVWSxTImWTsscW40h9zUrZ0KzeHCu5GwT87.zip?key=PJPHQXZVf724mSlcNZWiTQ&expire=1796426578&filename=Banished.v1.0.7.zip"
+      }
     ]
   },
   "description": "Arquivos de vários jogos"
