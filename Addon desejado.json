@@ -1,7 +1,12 @@
 {
-  "name": "nosso_repositorio_36-do_barulho.json",
+  "name": "Nosso_addon_repositorio_38",
   "games": {
     "Zelda-Wind-Waker": [
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://vimm.net/vault/128041"
+      },
       {
         "type": "other",
         "title": "Arquivos necessários adicionais",
@@ -21,11 +26,6 @@
         "type": "other",
         "title": "Arquivos (alternativo)",
         "url": "https://www.mediafire.com/file/nsi5fb4k8mf865t"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://vimm.net/vault/128041"
       }
     ],
     "rayman-legends": [
@@ -108,13 +108,6 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://archive.org/details/golden-eye-007-xbla.-7z"
-      }
-    ],
-    "gran-turismo-3-a-spec": [
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://romsfun.com/download/gran-turismo-3-a-spec-15866/5"
       }
     ],
     "Mario-Kart Wii": [
@@ -258,6 +251,13 @@
         "url": "https://gofile.io/d/haSvSn"
       }
     ],
+    "ultimate-spider-man": [
+      {
+        "type": "other",
+        "title": "Arquivos (JOGOS.txt)",
+        "url": "https://steamrip.com/ultimate-spider-man-free-download/"
+      }
+    ],
     "well-dweller": [
       {
         "type": "other",
@@ -276,7 +276,7 @@
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://datanodes.to/vyr9s2t61z21/The-Legend-of-Zelda-Links-Awakening-NSP-Base-Game.rar"
+        "url": "https://drive.dlarchive.my.id/dl/?id=tbd4uod8434708"
       },
       {
         "type": "other",
@@ -287,11 +287,6 @@
         "type": "other",
         "title": "prod.keys separadas",
         "url": "https://prodkeys.net/eden-prod-keys-update-6/"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://drive.dlarchive.my.id/dl/?id=tbd4uod8434708"
       }
     ],
     "Naruto-Storm-3-Full-Burst": [
@@ -396,6 +391,13 @@
         "url": "https://gofile.io/d/TwYhbx7F"
       }
     ],
+    "Garry's-Mod": [
+      {
+        "type": "other",
+        "title": "Arquivos (JOGOS.txt)",
+        "url": "https://steamrip.com/garrys-mod-free-download-2f/"
+      }
+    ],
     "persona-5": [
       {
         "type": "other",
@@ -491,6 +493,16 @@
         "type": "other",
         "title": "ZELDA OCARINA OF TIME CLÁSSICO INGLÊS ORIGINAL",
         "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-ocarina-of-time/"
+      },
+      {
+        "type": "other",
+        "title": "ZELDA OCARINA OF TIME em inglês",
+        "url": "https://www.mediafire.com/file/g4ixsur0ndpylzl/Legend+of+Zelda,+The_+Ocarina+of+Time.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "ZELDA OCARINA OF TIME PT BR",
+        "url": "https://www.mediafire.com/file/79dd3mf58vqjv57/Redux+e+Master+Quest+(BR)+(www.romsportugues.com).7z/file"
       }
     ],
     "zelda-majoras-mask": [
@@ -612,6 +624,18 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://www.mediafire.com/file/2c4pq375y3haqqd"
+      }
+    ],
+    "Midnight-Club-3-DUB": [
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://www.mediafire.com/file/pp5m5g097bttqtt"
+      },
+      {
+        "type": "other",
+        "title": "Rom[Clique no Download rápido]",
+        "url": "https://coolrom.com/roms/xbox/76933/Midnight_Club_3_-_DUB_Edition_Remix_(Europe).php"
       }
     ],
     "burnout-revenge": [
@@ -923,14 +947,6 @@
     "sonic-r": [
       {
         "type": "other",
-        "title": {
-          "pt": "Arquivos necessários",
-          "en": "Necessary files"
-        },
-        "url": "https://archive.org/download/sonic-r.-7z_202503/Sonic%20R.7z"
-      },
-      {
-        "type": "other",
         "title": "SONIC R",
         "url": "https://www.mediafire.com/file/oxghe9efwwgce3i/aRchivos-necesarios.zip/file"
       }
@@ -1051,21 +1067,11 @@
     "Contra-Legacy-of-War": [
       {
         "type": "other",
-        "title": "US ROM",
-        "url": "https://archive.org/download/ContraLegacyOfWar.7z/Contra%20-%20Legacy%20of%20War.7z"
-      },
-      {
-        "type": "other",
         "title": "GAME",
         "url": "https://coolrom.com/roms/psx/39006/Contra_-_Legacy_of_War.php"
       }
     ],
     "wwe-smackdown-vs-raw-2011": [
-      {
-        "type": "other",
-        "title": "Data",
-        "url": "https://dl.apkvision.net/wwe-smackdown-vs-raw-2011/WWE-SmackDown-vs-Raw-2011-apkvision.zip"
-      },
       {
         "type": "other",
         "title": "Data",
@@ -1198,11 +1204,6 @@
       {
         "type": "other",
         "title": "Dados do Jogo",
-        "url": "https://dl.xh.ax/d/071u3qoaaqgh?v=arXXycN-Q76ygyatWZFDL-OmfdMzRCvYdzQMujBRqRscSHl9Fw-hYlztI9bY0yDmxwom3ShIqnM9FuPoqvivtqKJu_y-Lbp98OIiVUNLv99VSUQ5C1wlnUl2kIQkicot6Gq_IncpqosFg44ZDuDgrh18uutt90xf-DkmZeTxKI-ewEnLd4FDLlXy_j361tQap43jr-aFimBpoE2rH-A"
-      },
-      {
-        "type": "other",
-        "title": "Dados do Jogo",
         "url": "https://gofile.io/d/QxNafKpy"
       }
     ],
@@ -1232,6 +1233,13 @@
         "type": "other",
         "title": "Dados do jogo(GoG)",
         "url": "https://www.mediafire.com/file/v5399c8zqa359tv/ShovelKnight-GOG.zip/file"
+      }
+    ],
+    "Megabonk": [
+      {
+        "type": "other",
+        "title": "Game Full",
+        "url": "https://www.mediafire.com/file/kn4ycjp46x61eao/Megabonk_Data.zip/file"
       }
     ],
     "rainworld": [
@@ -1298,6 +1306,13 @@
         "type": "other",
         "title": "Dados do jogo",
         "url": "https://coolrom.com/roms/xbox360/72112/Gears_of_War_3_(World).php"
+      }
+    ],
+    "midnight-club-los-angeles": [
+      {
+        "type": "other",
+        "title": "Dados do Jogo: Complete edition",
+        "url": "https://coolrom.com/roms/xbox360/73112/Midnight_Club_-_Los_Angeles_-_Complete_Edition.php"
       }
     ],
     "Skate-3": [
@@ -1463,6 +1478,13 @@
         "url": "https://romsfun.com/download/super-dragon-ball-z-89854/4"
       }
     ],
+    "Fallout-2": [
+      {
+        "type": "other",
+        "title": "Dados do Jogo",
+        "url": "https://steamrip.com/fallout-2-a-post-nuclear-role-playing-game-free-download/"
+      }
+    ],
     "final-fantasy-vii": [
       {
         "type": "other",
@@ -1475,6 +1497,13 @@
         "type": "other",
         "title": "Dados do jogo",
         "url": "https://www.mediafire.com/file/b9wz0548h25k7q5/FF8_APK%252BOBB_PT-BR.rar/file?action=check"
+      }
+    ],
+    "LEGO-Batman-The-Videogame": [
+      {
+        "type": "other",
+        "title": "Dados do jogo",
+        "url": "https://steamrip.com/lego-batman-the-videogame-free-download-1l/"
       }
     ],
     "Mario-Party-4": [
@@ -1662,37 +1691,6 @@
         "url": "https://datadock-host.site/f/RaMEr0F1"
       }
     ],
-    "Hollow-Knight-Silksong": [
-      {
-        "type": "other",
-        "title": "APK full",
-        "url": "https://dl.apkvision.org/hollow-knight-silksong/Silksong-v1.2.0-mod-menu-apkvision.apk"
-      }
-    ],
-    "Midnight-Club-3-DUB": [
-      {
-        "type": "other",
-        "title": "Rom[Clique no Download rápido]",
-        "url": "https://coolrom.com/roms/xbox/76933/Midnight_Club_3_-_DUB_Edition_Remix_(Europe).php"
-      },
-      {
-        "type": "other",
-        "title": "Rom Midnight",
-        "url": "https://apkvision.org/games/midnight-club-3-dub-edition-remix-135325/download/v0.2.0-obb/"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/pp5m5g097bttqtt"
-      }
-    ],
-    "midnight-club-los-angeles": [
-      {
-        "type": "other",
-        "title": "Dados do Jogo: Complete edition",
-        "url": "https://coolrom.com/roms/xbox360/73112/Midnight_Club_-_Los_Angeles_-_Complete_Edition.php"
-      }
-    ],
     "Gran-Turismo-2": [
       {
         "type": "other",
@@ -1706,11 +1704,6 @@
       }
     ],
     "Gran-turismo-4": [
-      {
-        "type": "other",
-        "title": "Game USA",
-        "url": "https://romsfun.com/download/gran-turismo-4-68036-12973/13"
-      },
       {
         "type": "other",
         "title": "Game USA RAR",
@@ -1748,13 +1741,6 @@
         "type": "other",
         "title": "Game Europa",
         "url": "https://coolrom.com/roms/xbox360/73308/Pro_Evolution_Soccer_2018_(Europe)_(En,Fr,It,De).php"
-      }
-    ],
-    "Megabonk": [
-      {
-        "type": "other",
-        "title": "Game Full",
-        "url": "https://www.mediafire.com/file/kn4ycjp46x61eao/Megabonk_Data.zip/file"
       }
     ],
     "Persona-4-Golden": [
@@ -1826,48 +1812,6 @@
         "url": "https://filekeeper.net/download"
       }
     ],
-    "Metal-Gear-Solid-2-HD": [
-      {
-        "type": "other",
-        "title": "Obbs",
-        "url": "https://archive.org/download/mgs-2-hd/MGS2HD.rar"
-      }
-    ],
-    "Banished": [
-      {
-        "type": "other",
-        "title": "Game",
-        "url": "https://download131.uploadhaven.com/1/application/zip/XZasyPVWSxTImWTsscW40h9zUrZ0KzeHCu5GwT87.zip?key=PJPHQXZVf724mSlcNZWiTQ&expire=1796426578&filename=Banished.v1.0.7.zip"
-      }
-    ],
-    "ultimate-spider-man": [
-      {
-        "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/ultimate-spider-man-free-download/"
-      }
-    ],
-    "Garry's-Mod": [
-      {
-        "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/garrys-mod-free-download-2f/"
-      }
-    ],
-    "Fallout-2": [
-      {
-        "type": "other",
-        "title": "Dados do Jogo",
-        "url": "https://steamrip.com/fallout-2-a-post-nuclear-role-playing-game-free-download/"
-      }
-    ],
-    "LEGO-Batman-The-Videogame": [
-      {
-        "type": "other",
-        "title": "Dados do jogo",
-        "url": "https://steamrip.com/lego-batman-the-videogame-free-download-1l/"
-      }
-    ],
     "ftl-faster-than-light": [
       {
         "type": "other",
@@ -1875,11 +1819,25 @@
         "url": "https://steamrip.com/ftl-faster-than-light-free-download/"
       }
     ],
+    "Metal-Gear-Solid-2-HD": [
+      {
+        "type": "other",
+        "title": "Obbs",
+        "url": "https://archive.org/download/mgs-2-hd/MGS2HD.rar"
+      }
+    ],
     "gta-iii-re3": [
       {
         "type": "other",
         "title": "Game",
         "url": "https://steamrip.com/grand-theft-auto-iii-free-download/"
+      }
+    ],
+    "Banished": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://download131.uploadhaven.com/1/application/zip/XZasyPVWSxTImWTsscW40h9zUrZ0KzeHCu5GwT87.zip?key=PJPHQXZVf724mSlcNZWiTQ&expire=1796426578&filename=Banished.v1.0.7.zip"
       }
     ],
     "Prince-of-Persia-Warrior-Within": [
@@ -1901,6 +1859,13 @@
         "type": "other",
         "title": "Game iso japan",
         "url": "https://archive.org/download/sony_playstation_portable_part4/Saru%21%20Get%20You%21%20SaruSaru%20Daisakusen%20%28Japan%29.zip"
+      }
+    ],
+    "Animal-Crossing": [
+      {
+        "type": "other",
+        "title": "ROM DE animal crossing",
+        "url": "https://www.romsgames.net/gamecube-rom-animal-crossing/"
       }
     ]
   },
