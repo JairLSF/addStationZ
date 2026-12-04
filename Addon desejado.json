@@ -1,5 +1,5 @@
 {
-  "name": "Nosso_addon_repositorio_38",
+  "name": "Nosso_addon_repositorio_41",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -1866,6 +1866,13 @@
         "type": "other",
         "title": "ROM DE animal crossing",
         "url": "https://www.romsgames.net/gamecube-rom-animal-crossing/"
+      }
+    ],
+    "WWE-12": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://coolrom.com/roms/xbox360/73770/WWE_'12.php"
       }
     ]
   },
