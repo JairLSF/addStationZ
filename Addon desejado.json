@@ -1,5 +1,5 @@
 {
-  "name": "Nosso_addon_repositorio_41",
+  "name": "nosso_repositorio-46",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -914,6 +914,26 @@
         "type": "other",
         "title": "Jogo traduzido",
         "url": "https://gofile.io/d/HaQ8Q8NT"
+      },
+      {
+        "type": "other",
+        "title": "Tradução pt br (apenas textos)",
+        "url": "https://www.mediafire.com/folder/rphm5bypi0mta/CubeEvil4_Language_Packs"
+      },
+      {
+        "type": "other",
+        "title": "Texture hd( use o app texturePacker)",
+        "url": "https://mega.nz/file/9MoR3ZwB#FxYW7MXdkV7sCROEdtmYfl8qaEBURw6aQponx-ghhHY"
+      },
+      {
+        "type": "other",
+        "title": "Resident Evil 4 (Europe) (En,Fr,De,Es,It) (Disc 1)",
+        "url": "https://archive.org/download/GameCube-Redump-2024-Individual-Games-Part2/Resident%20Evil%204%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29.zip"
+      },
+      {
+        "type": "other",
+        "title": "Resident Evil 4 (Europe) (En,Fr,De,Es,It) (Disc 2)",
+        "url": "https://archive.org/download/GameCube-Redump-2024-Individual-Games-Part2/Resident%20Evil%204%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29.zip"
       }
     ],
     "MHGU": [
@@ -1836,6 +1856,13 @@
         "url": "https://www.mediafire.com/file/0agrfaehpx29dn0/Dishwasher,+The+-+Dead+Samurai+(World)+(XBLA).zip/file"
       }
     ],
+    "WWE-12": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://coolrom.com/roms/xbox360/73770/WWE_'12.php"
+      }
+    ],
     "The-Elder-Scrolls-II-Daggerfall": [
       {
         "type": "other",
@@ -1913,13 +1940,6 @@
         "url": "https://www.romsgames.net/gamecube-rom-animal-crossing/"
       }
     ],
-    "WWE-12": [
-      {
-        "type": "other",
-        "title": "Game",
-        "url": "https://coolrom.com/roms/xbox360/73770/WWE_'12.php"
-      }
-    ],
     "American-McGee's-Alice-Re-Remaster": [
       {
         "type": "other",
@@ -1957,6 +1977,252 @@
         "type": "other",
         "title": "Extrair os nsp",
         "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file?dkey=9o21ic5ycvw&r=1146"
+      }
+    ],
+    "ppsspp": [
+      {
+        "type": "other",
+        "title": "PPSSPP development builds",
+        "url": "https://www.ppsspp.org/devbuilds/"
+      },
+      {
+        "type": "other",
+        "title": "XMB 6.61",
+        "url": "http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP"
+      },
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation-portable"
+      }
+    ],
+    "armsx2": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation-2"
+      }
+    ],
+    "azahar": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-3ds"
+      }
+    ],
+    "cemu-android": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-wii-u"
+      }
+    ],
+    "ax360e": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Microsoft/microsoft-xbox360"
+      }
+    ],
+    "dolphin": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms (gamcube)",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-gamecube"
+      },
+      {
+        "type": "other",
+        "title": "Onde encontrar roms(wii)",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-wii"
+      }
+    ],
+    "duckstation": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation"
+      }
+    ],
+    "epsxe": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation"
+      }
+    ],
+    "flycast": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sega/sega-dreamcast"
+      }
+    ],
+    "hakux": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Microsoft/microsoft-xbox"
+      }
+    ],
+    "aps3e": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation-3"
+      }
+    ],
+    "xendroid": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Microsoft/microsoft-xbox360"
+      }
+    ],
+    "x360-mobile": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Microsoft/microsoft-xbox360"
+      }
+    ],
+    "redream": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sega/sega-dreamcast"
+      }
+    ],
+    "my-boy": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-games"
+      }
+    ],
+    "pizza-boy-gba": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-games"
+      }
+    ],
+    "pizza-boy-gbc": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-games"
+      }
+    ],
+    "john-gbac": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-games"
+      }
+    ],
+    "m64plus-fz": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-games"
+      }
+    ],
+    "vita3k": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation-vita"
+      }
+    ],
+    "melonds": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-ds"
+      }
+    ],
+    "Fractal": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Nintendo/nintendo-wii-u"
+      }
+    ],
+    "rpcsx": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sony/sony-playstation-3"
+      }
+    ],
+    "md-emu": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sega/sega-games"
+      }
+    ],
+    "yaba-sanshiro-2": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Sega/sega-saturn"
+      }
+    ],
+    "lemuroid": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/"
+      }
+    ],
+    "retroarch": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/"
+      }
+    ],
+    "emuladores-ex": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/"
+      }
+    ],
+    "classicboy": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/"
+      }
+    ],
+    "mame4droid": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Retro%20&%20Arcade/arcade"
+      }
+    ],
+    "Xenolith": [
+      {
+        "type": "other",
+        "title": "Onde encontrar roms",
+        "url": "https://r-roms.github.io/Microsoft/microsoft-xbox360"
+      }
+    ],
+    "batman-arkham-city-goty": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://ankergames.net/game/batman-arkham-city"
+      }
+    ],
+    "call-of-duty-black-ops-1": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://steamrip.com/call-of-duty-black-ops-free-download-2b/"
       }
     ]
   },
