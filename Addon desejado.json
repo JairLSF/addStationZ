@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositorio-46",
+  "name": "meu_repositorio-48-fix2.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -1823,6 +1823,11 @@
         "type": "other",
         "title": "Title Keys(depende da cópia)",
         "url": "https://www.mediafire.com/file/3nymqw2vyynn2d8/title.keys/file"
+      },
+      {
+        "type": "other",
+        "title": "Game Update",
+        "url": "https://prodkeys.io/prod-keys-download/"
       }
     ],
     "Diablo-3": [
@@ -1854,6 +1859,13 @@
         "type": "other",
         "title": "Game",
         "url": "https://www.mediafire.com/file/0agrfaehpx29dn0/Dishwasher,+The+-+Dead+Samurai+(World)+(XBLA).zip/file"
+      }
+    ],
+    "WWE-2k14": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip"
       }
     ],
     "WWE-12": [
@@ -2211,18 +2223,42 @@
         "url": "https://r-roms.github.io/Microsoft/microsoft-xbox360"
       }
     ],
-    "batman-arkham-city-goty": [
+    "Batman-Arkham-City-GOTY": [
       {
         "type": "other",
         "title": "Game",
         "url": "https://ankergames.net/game/batman-arkham-city"
       }
     ],
-    "call-of-duty-black-ops-1": [
+    "Call-of-Duty-Black-Ops-1": [
       {
         "type": "other",
         "title": "Game",
         "url": "https://steamrip.com/call-of-duty-black-ops-free-download-2b/"
+      }
+    ],
+    "WWE-SmackDown-vs.-Raw-2011": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip"
+      }
+    ],
+    "Prince-of-Persia-Trilogy": [
+      {
+        "type": "other",
+        "title": "Prince of Persia: Warrior Within",
+        "url": "https://steamrip.com/prince-of-persia-warrior-within-free-download/"
+      },
+      {
+        "type": "other",
+        "title": "Prince of Persia: The Sands of Time",
+        "url": "https://steamrip.com/prince-of-persia-the-sands-of-time-free-download/"
+      },
+      {
+        "type": "other",
+        "title": "Prince of Persia The Two Thrones",
+        "url": "https://pixeldrain.com/u/JQh1W336"
       }
     ]
   },
