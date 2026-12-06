@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio_51-fix-2.json",
+  "name": "meu_repositorio_51-fix-3.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -891,11 +891,6 @@
       }
     ],
     "God-of-War-Collection": [
-      {
-        "type": "other",
-        "title": "Game:",
-        "url": "https://devuploads.com/zpf8rn1cfmg9"
-      },
       {
         "type": "other",
         "title": "PKG e bin",
@@ -2012,8 +2007,8 @@
       },
       {
         "type": "other",
-        "title": "Extrair os nsp",
-        "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file?dkey=9o21ic5ycvw&r=1146"
+        "title": "Extrair os NSP",
+        "url": "https://droidports.com/games/animal-crossing-new-horizons"
       }
     ],
     "ppsspp": [
@@ -2306,6 +2301,69 @@
         "type": "patch",
         "title": "2 (addon)",
         "url": "https://romsfun.com/download/dark-souls-ii-2-48791/3"
+      }
+    ],
+    "Dead-Space-Mobile": [
+      {
+        "type": "video",
+        "title": "Gameplay",
+        "url": "https://youtu.be/wPvgTV9gr8s"
+      }
+    ],
+    "Diablo-2": [
+      {
+        "type": "video",
+        "title": "Gameplay",
+        "url": "https://youtu.be/Avcg2MbaAd4"
+      }
+    ],
+    "God-Of-War-Betrayal": [
+      {
+        "type": "other",
+        "title": "Gameplay",
+        "url": "https://youtu.be/IgMxAF7amo8"
+      }
+    ],
+    "Diablo-II-Resurrected": [
+      {
+        "type": "video",
+        "title": "Gameplay",
+        "url": "https://youtu.be/FAaQwZQGUo0"
+      }
+    ],
+    "hytale": [
+      {
+        "type": "other",
+        "title": "Gameplay",
+        "url": "https://youtu.be/5ipaGFNUtnc"
+      }
+    ],
+    "micropolis-simcity": [
+      {
+        "type": "video",
+        "title": "Gameplay",
+        "url": "https://youtu.be/opJl0RDIDUE"
+      }
+    ],
+    "Iron-Man-3": [
+      {
+        "type": "other",
+        "title": "Gameplay",
+        "url": "https://youtu.be/mv-p8sqFQ8I"
+      }
+    ],
+    "minecraft-java": [
+      {
+        "type": "other",
+        "title": "Gameplay",
+        "url": "https://youtu.be/iIbFs-2ohvA"
+      }
+    ],
+    "Metal-Gear-Solid-Mobile": [
+      {
+        "type": "other",
+        "title": "Gameplay",
+        "url": "https://youtu.be/U6mdmmEzO6E"
       }
     ]
   },
