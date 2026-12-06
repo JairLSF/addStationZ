@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio-48.fix4",
+  "name": "meu_repositorio-49",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -96,6 +96,11 @@
         "type": "other",
         "title": "Arquivo para execução",
         "url": "https://www.mediafire.com/file/fvdz2cbmtx0o22d/FHDUBPTBX.rar/file?action=check"
+      },
+      {
+        "type": "other",
+        "title": "Arquivos ISO (alternativo)",
+        "url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip"
       }
     ],
     "goldeneye-007": [
@@ -890,6 +895,11 @@
         "type": "other",
         "title": "Game:",
         "url": "https://pixeldrain.com/l/p8sc8Dup"
+      },
+      {
+        "type": "other",
+        "title": "Game:",
+        "url": "https://devuploads.com/zpf8rn1cfmg9"
       }
     ],
     "ghost-of-sparta": [
@@ -1125,6 +1135,11 @@
         "type": "other",
         "title": "US, EU ROM",
         "url": "https://tinu.be/RfkuTZ7"
+      },
+      {
+        "type": "other",
+        "title": "US, EU ROM",
+        "url": "https://archive.org/download/microsoft_xbox360_t_part2/Tony%20Hawk%27s%20Project%208%20%28USA%2C%20Europe%29.zip"
       }
     ],
     "LEGO-Marvel-Super-Heroes": [
@@ -1198,6 +1213,16 @@
         "type": "other",
         "title": "Versão Shield: DLCs",
         "url": "https://share.zip/file/19916e1b-21e4-40e7-bf66-2e004340b8f1"
+      },
+      {
+        "type": "other",
+        "title": "Versão sword: update",
+        "url": "https://direct-stor.berkasdrive.com/_UPLOAD_KAZU/2025/11/26/sv5cw93s-Pedang_v458752_.nsp?filename=Pedang%20%5Bv458752%5D%20ROMSNS.COM.nsp"
+      },
+      {
+        "type": "other",
+        "title": "Extrair os nsp",
+        "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file?dkey=9o21ic5ycvw&r=1146"
       }
     ],
     "asuras-wrath": [
@@ -1715,6 +1740,11 @@
         "type": "other",
         "title": "Prod Keys",
         "url": "https://www.mediafire.com/file/n6ehjhb3m35zjop/prod.keys/file"
+      },
+      {
+        "type": "other",
+        "title": "Extrair os nsp",
+        "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file?dkey=9o21ic5ycvw&r=1146"
       }
     ],
     "naughty-bear": [
@@ -1859,6 +1889,11 @@
         "type": "other",
         "title": "Game",
         "url": "https://tinu.be/C2LK5eK"
+      },
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip"
       }
     ],
     "WWE-12": [
@@ -2254,6 +2289,11 @@
         "type": "other",
         "title": "Arquivo",
         "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
+      },
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip"
       }
     ]
   },
