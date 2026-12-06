@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio-50-fix",
+  "name": "meu_repositorio_51-fix-2.json",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -94,13 +94,13 @@
       },
       {
         "type": "other",
-        "title": "Arquivo para execução",
-        "url": "https://www.mediafire.com/file/fvdz2cbmtx0o22d/FHDUBPTBX.rar/file?action=check"
+        "title": "Arquivos ISO (alternativo)",
+        "url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip"
       },
       {
         "type": "other",
-        "title": "Arquivos ISO (alternativo)",
-        "url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip"
+        "title": "Arquivo para execução",
+        "url": "https://www.mediafire.com/file/fvdz2cbmtx0o22d/FHDUBPTBX.rar/file?action=check"
       }
     ],
     "goldeneye-007": [
@@ -893,6 +893,11 @@
     "God-of-War-Collection": [
       {
         "type": "other",
+        "title": "Game:",
+        "url": "https://devuploads.com/zpf8rn1cfmg9"
+      },
+      {
+        "type": "other",
         "title": "PKG e bin",
         "url": "https://pixeldrain.com/l/kL5t2XQS"
       }
@@ -1109,6 +1114,13 @@
         "type": "other",
         "title": "GAME",
         "url": "https://coolrom.com/roms/psx/39006/Contra_-_Legacy_of_War.php"
+      }
+    ],
+    "wwe-smackdown-vs-raw-2011": [
+      {
+        "type": "other",
+        "title": "Data",
+        "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
       }
     ],
     "The-Elder-Scrolls-IV-Oblivion": [
@@ -1825,27 +1837,22 @@
       {
         "type": "other",
         "title": "Game Base",
-        "url": "https://datadock-host.site/f/vr6WWWqM"
+        "url": "https://drive.dlarchive.my.id/dl/?id=t8ucjl5cb5edab"
       },
       {
         "type": "other",
         "title": "Prod Keys",
-        "url": "https://www.mediafire.com/file/n6ehjhb3m35zjop/prod.keys/file"
-      },
-      {
-        "type": "other",
-        "title": "Title Keys(depende da cópia)",
-        "url": "https://www.mediafire.com/file/3nymqw2vyynn2d8/title.keys/file"
-      },
-      {
-        "type": "other",
-        "title": "Game Update",
         "url": "https://prodkeys.io/prod-keys-download/"
       },
       {
         "type": "other",
-        "title": "O que você quer",
-        "url": "https://romsfun.com/roms/ps-vita/persona-4-golden-3.html"
+        "title": "Title Keys(depende da cópia)",
+        "url": "https://prodkeys.io/prod-keys-download/"
+      },
+      {
+        "type": "other",
+        "title": "Game Update",
+        "url": "https://drive.dlarchive.my.id/dl/?id=tilt49139ec993"
       }
     ],
     "Diablo-3": [
@@ -1883,12 +1890,12 @@
       {
         "type": "other",
         "title": "Game",
-        "url": "https://tinu.be/C2LK5eK"
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip"
       },
       {
         "type": "other",
         "title": "Game",
-        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip"
+        "url": "https://tinu.be/C2LK5eK"
       }
     ],
     "WWE-12": [
@@ -1971,8 +1978,8 @@
     "Animal-Crossing": [
       {
         "type": "other",
-        "title": "ROM DE animal crossing",
-        "url": "https://www.romsgames.net/gamecube-rom-animal-crossing/"
+        "title": "ISO ROM US",
+        "url": "https://archive.org/download/animal-crossing-usa/Animal%20Crossing%20%28USA%29.iso"
       }
     ],
     "American-McGee's-Alice-Re-Remaster": [
@@ -2255,6 +2262,18 @@
         "url": "https://steamrip.com/call-of-duty-black-ops-free-download-2b/"
       }
     ],
+    "WWE-SmackDown-vs.-Raw-2011": [
+      {
+        "type": "other",
+        "title": "Game",
+        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip"
+      },
+      {
+        "type": "other",
+        "title": "Arquivo",
+        "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
+      }
+    ],
     "Prince-of-Persia-Trilogy": [
       {
         "type": "other",
@@ -2270,25 +2289,6 @@
         "type": "other",
         "title": "Prince of Persia The Two Thrones",
         "url": "https://pixeldrain.com/u/JQh1W336"
-      }
-    ],
-    "wwe-smackdown-vs-raw-2011": [
-      {
-        "type": "other",
-        "title": "Arquivo",
-        "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
-      }
-    ],
-    "WWE-SmackDown-vs.-Raw-2011": [
-      {
-        "type": "other",
-        "title": "Arquivo",
-        "url": "https://coolrom.com/roms/xbox360/73757/WWE_SmackDown_vs._Raw_2011.php"
-      },
-      {
-        "type": "other",
-        "title": "Game",
-        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip"
       }
     ],
     "Dark-Souls-1+2": [
