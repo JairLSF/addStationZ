@@ -1846,6 +1846,11 @@
         "type": "other",
         "title": "Game Update",
         "url": "https://prodkeys.io/prod-keys-download/"
+      },
+      {
+        "type": "other",
+        "title": "O que você quer",
+        "url": "https://romsfun.com/roms/ps-vita/persona-4-golden-3.html"
       }
     ],
     "Diablo-3": [
@@ -2289,6 +2294,23 @@
         "type": "other",
         "title": "Game",
         "url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip"
+      }
+    ],
+    "Dark-Souls-1+2": [
+      {
+        "type": "other",
+        "title": "1",
+        "url": "https://romsfun.com/download/dark-souls-3-47895/5"
+      },
+      {
+        "type": "other",
+        "title": "2",
+        "url": "https://romsfun.com/download/dark-souls-ii-2-48791/2"
+      },
+      {
+        "type": "patch",
+        "title": "2 (addon)",
+        "url": "https://romsfun.com/download/dark-souls-ii-2-48791/3"
       }
     ]
   },
