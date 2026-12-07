@@ -2370,6 +2370,42 @@
         "title": "PSVita",
         "url": "https://romsfun.com/download/chaos-rings-101554/1"
       }
+    ],
+    "chaos-rings-ii": [
+      {
+        "type": "other",
+        "title": "PS Vita",
+        "url": "https://romsfun.com/download/chaos-rings-ii-101556"
+      },
+      {
+        "type": "other",
+        "title": "iPad",
+        "url": "https://archive.org/download/CHAOS_RINGS_II_for_iPad_2.1.0_ios_4.3/CHAOS_RINGS_II_for_iPad_2.1.0_ios_4.3.ipa"
+      }
+    ],
+    "chaos-rings-iii": [
+      {
+        "type": "other",
+        "title": "PSVita",
+        "url": "https://romsfun.com/download/chaos-rings-iii-101558"
+      }
+    ],
+    "chaos-rings-omega": [
+      {
+        "type": "other",
+        "title": "iPad",
+        "url": "https://archive.org/download/CHAOS_RINGS___for_iPad_3.1.0_ios_3.2/CHAOS_RINGS___for_iPad_3.1.0_ios_3.2.ipa"
+      },
+      {
+        "type": "other",
+        "title": "PSVITA",
+        "url": "https://romsfun.com/download/chaos-rings-omega-101562"
+      },
+      {
+        "type": "other",
+        "title": "Android",
+        "url": "https://pixeldrain.com/l/wxSLZM1T"
+      }
     ]
   },
   "description": "Arquivos de vários jogos"
