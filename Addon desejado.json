@@ -2007,8 +2007,16 @@
       },
       {
         "type": "other",
-        "title": "Extrair os NSP",
+        "title": {
+          "pt": "Verificar NSP correto",
+          "en": "Verify NSP correct"
+        },
         "url": "https://droidports.com/games/animal-crossing-new-horizons"
+      },
+      {
+        "type": "other",
+        "title": "Extractor NSP",
+        "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file"
       }
     ],
     "ppsspp": [
