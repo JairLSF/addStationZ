@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio_52",
+  "name": "meu_repositorio_53",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -94,8 +94,8 @@
       },
       {
         "type": "other",
-        "title": "Arquivos ISO (alternativo)",
-        "url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip"
+        "title": "Arquivo ISO (archive.org)",
+        "url": "https://tinu.be/bq4n2w0"
       },
       {
         "type": "other",
@@ -1718,23 +1718,13 @@
       },
       {
         "type": "other",
-        "title": "Rom",
-        "url": "https://share.zip/file/c4d4cb65-c289-4450-8da7-3a600b5f8874"
-      },
-      {
-        "type": "other",
-        "title": "Atualização",
-        "url": "https://share.zip/file/240f2b8c-4199-4447-ba0b-8110e08212e9"
-      },
-      {
-        "type": "other",
         "title": "Prod Keys",
         "url": "https://www.mediafire.com/file/n6ehjhb3m35zjop/prod.keys/file"
       },
       {
         "type": "other",
-        "title": "Extrair os nsp",
-        "url": "https://www.mediafire.com/file/j3dqbyrgc6vsdgl/NxDump-apk%2Bwith%2BDLC%2BSupport.zip/file?dkey=9o21ic5ycvw&r=1146"
+        "title": "Jogo + update",
+        "url": "https://gofile.io/d/NFKO4J54"
       }
     ],
     "naughty-bear": [
@@ -2349,7 +2339,7 @@
         "url": "https://youtu.be/U6mdmmEzO6E"
       }
     ],
-    "chaos-rings": [
+    "Chaos-Rings": [
       {
         "type": "other",
         "title": "iPhone",
@@ -2371,7 +2361,7 @@
         "url": "https://romsfun.com/download/chaos-rings-101554/1"
       }
     ],
-    "chaos-rings-ii": [
+    "Chaos-Rings-II": [
       {
         "type": "other",
         "title": "PS Vita",
@@ -2383,14 +2373,14 @@
         "url": "https://archive.org/download/CHAOS_RINGS_II_for_iPad_2.1.0_ios_4.3/CHAOS_RINGS_II_for_iPad_2.1.0_ios_4.3.ipa"
       }
     ],
-    "chaos-rings-iii": [
+    "Chaos-Rings-III": [
       {
         "type": "other",
         "title": "PSVita",
         "url": "https://romsfun.com/download/chaos-rings-iii-101558"
       }
     ],
-    "chaos-rings-omega": [
+    "Chaos-Rings-Omega": [
       {
         "type": "other",
         "title": "iPad",
@@ -2405,6 +2395,45 @@
         "type": "other",
         "title": "Android",
         "url": "https://pixeldrain.com/l/wxSLZM1T"
+      }
+    ],
+    "castlevania-belmonts-curse": [
+      {
+        "type": "other",
+        "title": "Keys",
+        "url": "https://www.dropbox.com/scl/fi/n95ix5sannlvb7sf0c9qr/ProdKeys.NET-v22.5.0.zip?rlkey=uafkgrfgeyhru8jehobrle265&st=yd7lj2df&dl=1"
+      },
+      {
+        "type": "other",
+        "title": "Base Game",
+        "url": "https://share.zip/file/0ec7d079-d5df-4641-a539-c5e7e7c44425"
+      },
+      {
+        "type": "patch",
+        "title": "Update game",
+        "url": "https://share.zip/file/4f906277-b6b5-4c2d-a15a-de9c0e6ad795"
+      }
+    ],
+    "shinobi-art-of-vengeance": [
+      {
+        "type": "other",
+        "title": "Base Game",
+        "url": "https://gofile.io/d/Uc7pe6"
+      },
+      {
+        "type": "patch",
+        "title": "1 - Update Game parte 1",
+        "url": "https://megaup.net/dc4cf0229a7ed80225311cc316498be1/SNBI-AOV-NSwTcH-NSP-Update121-Ziperto.part1.rar"
+      },
+      {
+        "type": "patch",
+        "title": "2 - Update parte 2",
+        "url": "https://megaup.net/c51b2bf5a1cb1f4ceff1bd92ac7cda20/SNBI-AOV-NSwTcH-NSP-Update121-Ziperto.part2.rar"
+      },
+      {
+        "type": "other",
+        "title": "Keys",
+        "url": "https://www.dropbox.com/scl/fi/n95ix5sannlvb7sf0c9qr/ProdKeys.NET-v22.5.0.zip?rlkey=uafkgrfgeyhru8jehobrle265&st=yd7lj2df&dl=1"
       }
     ]
   },
