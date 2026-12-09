@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio_55.fix",
+  "name": "meu_repositorio_56",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -2382,6 +2382,41 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://www.mediafire.com/file/z1asz1b4oup4iyu/game.zip/file"
+      }
+    ],
+    "the-sims-2": [
+      {
+        "type": "other",
+        "title": "data",
+        "url": "https://dl.apkvision.net/the-sims-2/The-Sims-2-apkvision.zip"
+      }
+    ],
+    "cyberpunk-2077": [
+      {
+        "type": "other",
+        "title": "Executável",
+        "url": "https://www.rootz.so/d/KJLvs#Cyberpunk.2077.v2.31a.dmg"
+      }
+    ],
+    "the-binding-of-isaac": [
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://www.mediafire.com/file/6jao4qdrtasv7k7/113200-GameDrive.Org.rar/file"
+      }
+    ],
+    "ninja-gaiden-black": [
+      {
+        "type": "other",
+        "title": "ISO ROM",
+        "url": "https://pixeldrain.com/u/bLZ7zA6R"
+      }
+    ],
+    "Gangstar-Rio-Legacy": [
+      {
+        "type": "video",
+        "title": "Gameplay",
+        "url": "https://youtu.be/aF2FfvD7jLU"
       }
     ]
   },
