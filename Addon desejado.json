@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio_53",
+  "name": "meu_repositorio_54",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -94,8 +94,8 @@
       },
       {
         "type": "other",
-        "title": "Arquivo ISO (archive.org)",
-        "url": "https://tinu.be/bq4n2w0"
+        "title": "Arquivo ISO",
+        "url": "https://pixeldrain.com/u/ag8cz88F"
       },
       {
         "type": "other",
@@ -1732,11 +1732,6 @@
         "type": "other",
         "title": "Game base",
         "url": "https://www.mediafire.com/file/4qkdngl2r6fmccc/N_B%25E2%2582%25AC%25E2%2588%2586%25E2%2582%25B9_G_%25E2%2582%25ACD%25C2%25A1T%25C2%25A1%25E2%2588%2585%25E2%2581%25BF_%2528TriploPlayBR%2529.rar/file"
-      },
-      {
-        "type": "other",
-        "title": "DLC",
-        "url": "https://archive.org/download/msx360gcdlc/Naughty.Bear.DLC.RF.X360-ZTM.rar"
       }
     ],
     "Resident-Evil-6": [
@@ -1868,12 +1863,7 @@
       {
         "type": "other",
         "title": "Game",
-        "url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip"
-      },
-      {
-        "type": "other",
-        "title": "Game",
-        "url": "https://tinu.be/C2LK5eK"
+        "url": "https://pixeldrain.com/u/RyFWfbRo"
       }
     ],
     "WWE-12": [
@@ -1958,13 +1948,6 @@
         "type": "other",
         "title": "ISO ROM US",
         "url": "https://archive.org/download/animal-crossing-usa/Animal%20Crossing%20%28USA%29.iso"
-      }
-    ],
-    "American-McGee's-Alice-Re-Remaster": [
-      {
-        "type": "other",
-        "title": "Game",
-        "url": "https://archive.org/download/alice_202106/Alice1_2011_vanilla.7z"
       }
     ],
     "Animal-Crossing-New-Horizons": [
@@ -2406,34 +2389,57 @@
       {
         "type": "other",
         "title": "Base Game",
-        "url": "https://share.zip/file/0ec7d079-d5df-4641-a539-c5e7e7c44425"
+        "url": "https://akirabox.com/dZxG5XgBZzVj/file"
       },
       {
         "type": "patch",
         "title": "Update game",
-        "url": "https://share.zip/file/4f906277-b6b5-4c2d-a15a-de9c0e6ad795"
+        "url": "https://akirabox.to/5pVzNKPwpG7w/file"
       }
     ],
     "shinobi-art-of-vengeance": [
       {
         "type": "other",
         "title": "Base Game",
-        "url": "https://gofile.io/d/Uc7pe6"
+        "url": "https://akirabox.com/b5OzdRR28mB8/file"
       },
       {
         "type": "patch",
-        "title": "1 - Update Game parte 1",
-        "url": "https://megaup.net/dc4cf0229a7ed80225311cc316498be1/SNBI-AOV-NSwTcH-NSP-Update121-Ziperto.part1.rar"
-      },
-      {
-        "type": "patch",
-        "title": "2 - Update parte 2",
-        "url": "https://megaup.net/c51b2bf5a1cb1f4ceff1bd92ac7cda20/SNBI-AOV-NSwTcH-NSP-Update121-Ziperto.part2.rar"
+        "title": "Update Game",
+        "url": "https://akirabox.com/Pbe3PMMaJzlX/file"
       },
       {
         "type": "other",
         "title": "Keys",
         "url": "https://www.dropbox.com/scl/fi/n95ix5sannlvb7sf0c9qr/ProdKeys.NET-v22.5.0.zip?rlkey=uafkgrfgeyhru8jehobrle265&st=yd7lj2df&dl=1"
+      }
+    ],
+    "gravity-rush": [
+      {
+        "type": "other",
+        "title": "PKG & BIN US PS VITA",
+        "url": "https://pixeldrain.com/l/7cf74Abm"
+      }
+    ],
+    "alice-madness-returns": [
+      {
+        "type": "other",
+        "title": "ISO USA XBOX 360",
+        "url": "https://gofile.io/d/9fabUEem"
+      }
+    ],
+    "American-McGee's-Alice-Re-Remaster": [
+      {
+        "type": "other",
+        "title": "Full archive",
+        "url": "https://www.myabandonware.com/download/mnuy-american-mcgee-s-alice"
+      }
+    ],
+    "no, i'm-not-a-human": [
+      {
+        "type": "other",
+        "title": "Arquivos",
+        "url": "https://www.mediafire.com/file/z1asz1b4oup4iyu/game.zip/file"
       }
     ]
   },
