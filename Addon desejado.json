@@ -2418,6 +2418,49 @@
         "title": "Gameplay",
         "url": "https://youtu.be/aF2FfvD7jLU"
       }
+    ],
+    "Grand-Theft-Auto-San-Andreas": [
+      {
+        "type": "other",
+        "title": "Rio de Janeiro mod",
+        "url": "https://pixeldrain.com/u/HUcsx2Em"
+      },
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://www.mediafire.com/file_premium/kb75cebhj6hhifl/GTA_SA_1.0.7z/file?action=check"
+      },
+      {
+        "type": "other",
+        "title": {
+          "pt": "Mods para uso com Modloader",
+          "en": "Mods for use with Modloader"
+        },
+        "url": "https://www.gtainside.com"
+      }
+    ],
+    "Hollow-Knight-Silksong": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Comprar",
+          "en": "Buy"
+        },
+        "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+      }
+    ],
+    "LEGO-Batman-The-Videogame": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Comprar",
+          "en": "Buy"
+        },
+        "url": "https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/"
+      }
     ]
   },
   "description": "Arquivos de vários jogos"
