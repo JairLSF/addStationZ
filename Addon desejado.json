@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositório_57",
+  "name": "nosso_repositório_57-fix_1",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -2410,6 +2410,16 @@
           "en": "Mods for use with Modloader"
         },
         "url": "https://www.gtainside.com"
+      },
+      {
+        "type": "video",
+        "title": "Dublado PT-BR Tutorial",
+        "url": "https://youtu.be/UkN28ysJSZw"
+      },
+      {
+        "type": "other",
+        "title": "DUB PT-BR Arquivos",
+        "url": "https://pixeldrain.com/u/HusX5G3s"
       }
     ],
     "LEGO-Batman-The-Videogame": [
@@ -2432,6 +2442,14 @@
         "type": "other",
         "title": "Fallout 3",
         "url": "https://urlsrt.com/fallout3"
+      },
+      {
+        "type": "other",
+        "title": {
+          "pt": "New Vegas correção",
+          "en": "New Vegas patch"
+        },
+        "url": "https://www.mediafire.com/file/92tay9vvb8manlb/New_Vegas_patch.7z/file"
       }
     ],
     "bully": [
@@ -2442,6 +2460,11 @@
           "en": "Files"
         },
         "url": "https://www.mediafire.com/file/f1e2idok5x7hgrt/Bully+NativePort.com.rar/file?action=check"
+      },
+      {
+        "type": "video",
+        "title": "Dublado PT-BR",
+        "url": "https://youtu.be/8japTkGsPIM"
       }
     ]
   },
