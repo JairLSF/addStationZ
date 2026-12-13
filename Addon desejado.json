@@ -113,18 +113,13 @@
     "Mario-Kart Wii": [
       {
         "type": "other",
-        "title": "Launcher antigo (0.4.10)",
-        "url": "http://t.me/ladajgames/39678/42881"
-      },
-      {
-        "type": "other",
         "title": "Arquivos",
-        "url": "https://archive.org/download/mario-kart_202107/MarioKart.iso"
+        "url": "https://urlsrt.com/mkart"
       },
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://gofile.io/d/v1ynfEpZ"
+        "title": "common-key",
+        "url": "https://www.mediafire.com/file/g2m90o4gjmp33uk/common-key.bin/file"
       }
     ],
     "Metroid-Prime": [
@@ -428,6 +423,11 @@
         "type": "other",
         "title": "Arquivos (JOGOS.txt)",
         "url": "https://romsfun.com/roms/nintendo-wii/monster-hunter-3-tri-id1.html"
+      },
+      {
+        "type": "other",
+        "title": "common-key (optional)",
+        "url": "https://www.mediafire.com/file/g2m90o4gjmp33uk/common-key.bin/file"
       }
     ],
     "MK-Armageddon": [
@@ -656,6 +656,11 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://romsfun.com/download/new-super-mario-bros-58600-13275/7"
+      },
+      {
+        "type": "other",
+        "title": "common-key (optional)",
+        "url": "https://www.mediafire.com/file/g2m90o4gjmp33uk/common-key.bin/file"
       }
     ],
     "automobili-lamborghini": [
