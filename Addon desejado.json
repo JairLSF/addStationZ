@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositório_57-fix_2",
+  "name": "nosso_repositório_57-fix_3",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -31,8 +31,8 @@
     "rayman-legends": [
       {
         "type": "other",
-        "title": "ROM Xbox 360 via romsfun",
-        "url": "https://romsfun.com/download/rayman-legends-3-34931/1"
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file_premium/80cx410enfh62lz/Raym4%2524L%2524G%2524Nd%2524PTBR%2524%2524t0kY0.zip/file"
       }
     ],
     "rayman-origins": [
@@ -42,14 +42,14 @@
         "url": "https://megadb.net/bvm1mddg4vqf?pt=aTc2b3F3OU5mYS9ZQmZ5Q1B3SGNrM0JpVjFsSFNUSjJlSFV2TlZweWMyNUdkV3BUYmtFOVBRPT0%3D"
       },
       {
-        "type": "other",
-        "title": "Game:",
+        "type": "manual",
+        "title": "Game lite",
         "url": "https://www.mediafire.com/file/rw4ma4stpcwhxhc/RaymanOrigins-lite.zip/file"
       },
       {
         "type": "other",
         "title": "Versão full",
-        "url": "https://www.mediafire.com/file/2t92ib1d9tilysn/Rayman+Origins.zip/file?action=check"
+        "url": "https://www.mediafire.com/file/1she9gelcdi9h86/RO-XEX.rar/file"
       }
     ],
     "celeste": [
@@ -496,16 +496,6 @@
       }
     ],
     "zelda-majoras-mask": [
-      {
-        "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/sx6em6l1ojc46jf"
-      },
-      {
-        "type": "other",
-        "title": "Jogo traduzido",
-        "url": "https://gofile.io/d/wqAX8J"
-      },
       {
         "type": "other",
         "title": "ROM EM INGLÊS",
