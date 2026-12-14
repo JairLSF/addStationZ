@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositório_57-fix_5",
+  "name": "nosso_repositório_58",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -652,6 +652,11 @@
         "type": "other",
         "title": "Arquivo para execução GTA 4",
         "url": "https://www.mediafire.com/file/m0boo7891piop7z/EXTRACT+IV+(USA).zip/file?dkey=9o3zlh9rswe&r=1485&action=check"
+      },
+      {
+        "type": "other",
+        "title": "Keyboard PC",
+        "url": "https://github-store.org/app?repo=klausw/hackerskeyboard"
       }
     ],
     "mario-kart-64": [
@@ -704,7 +709,7 @@
     "gta-vice-city-stories": [
       {
         "type": "other",
-        "title": "PSPRom",
+        "title": "Arquibo",
         "url": "https://www.mediafire.com/file/4frdenz1m6nqt52/VICE_CITY_PSP_V3.rar/file"
       }
     ],
@@ -1167,7 +1172,7 @@
       {
         "type": "other",
         "title": "Dados do jogo",
-        "url": "https://gogunlocked.com/barony-free-download/"
+        "url": "https://drive.google.com/file/d/15L8mFI8XDDr795TA5f_i9SmDMtIO-G04/view?usp=drivesdk"
       }
     ],
     "Bioshock-Classic-PC": [
@@ -1830,6 +1835,11 @@
         "type": "other",
         "title": "Game",
         "url": "https://steamrip.com/grand-theft-auto-iii-free-download/"
+      },
+      {
+        "type": "other",
+        "title": "Keyboard PC",
+        "url": "https://github-store.org/app?repo=klausw/hackerskeyboard"
       }
     ],
     "Banished": [
@@ -2433,8 +2443,13 @@
       },
       {
         "type": "other",
-        "title": "Mod menu",
+        "title": "Versão com ícone original do game",
         "url": "https://github-store.org/app?repo=gtasapc/gtasapc"
+      },
+      {
+        "type": "other",
+        "title": "Keyboard PC",
+        "url": "https://github-store.org/app?repo=klausw/hackerskeyboard"
       }
     ],
     "LEGO-Batman-The-Videogame": [
