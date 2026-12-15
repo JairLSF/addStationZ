@@ -1,5 +1,5 @@
 {
-  "name": "nosso_repositório_58",
+  "name": "59-repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -1638,18 +1638,18 @@
     "Pokémon-Legends-Arceus": [
       {
         "type": "other",
-        "title": "Arquivos adicionais",
-        "url": "https://www.mediafire.com/file/twqbewv8pber7q3/Arceus_Patch_By_Berlin1.rar/file?dkey=1ald20uev9q&r=761"
-      },
-      {
-        "type": "other",
         "title": "Prod Keys",
         "url": "https://www.mediafire.com/file/n6ehjhb3m35zjop/prod.keys/file"
       },
       {
         "type": "other",
-        "title": "Jogo + update",
-        "url": "https://gofile.io/d/NFKO4J54"
+        "title": "Game + update",
+        "url": "https://pixeldrain.com/l/6B3eX6Wj"
+      },
+      {
+        "type": "other",
+        "title": "Drivers Turnip",
+        "url": "https://gamenative.app/drivers/"
       }
     ],
     "naughty-bear": [
@@ -1845,8 +1845,8 @@
     "Banished": [
       {
         "type": "other",
-        "title": "Game",
-        "url": "https://download131.uploadhaven.com/1/application/zip/XZasyPVWSxTImWTsscW40h9zUrZ0KzeHCu5GwT87.zip?key=PJPHQXZVf724mSlcNZWiTQ&expire=1796426578&filename=Banished.v1.0.7.zip"
+        "title": "Arquivos",
+        "url": "https://www.mediafire.com/file/pzl8iatexmvza5n/Banished.zip/file&expire=1796426578&filename=Banished.v1.0.7.zip"
       }
     ],
     "Prince-of-Persia-Warrior-Within": [
@@ -2503,7 +2503,7 @@
       }
     ]
   },
-  "description": "Arquivos de vários jogos",
+  "description": "Arquivos de vários jogos / Files Games",
   "drivers": [
     {
       "title": "Turnip Drivers",
