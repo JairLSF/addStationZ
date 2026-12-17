@@ -1,5 +1,5 @@
 {
-  "name": "59-repositorio-addon",
+  "name": "60-repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -213,13 +213,8 @@
     "Prince-Of-Persia-The-Sands-Of-Time": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://vimm.net/vault/15814"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos (alternativo)",
-        "url": "https://romspure.cc/download/prince-of-persia-the-sands-of-time-3-105798/2"
+        "title": "ROM",
+        "url": "https://shty.in/persands"
       }
     ],
     "sonic-unleashed": [
@@ -249,8 +244,8 @@
     "ultimate-spider-man": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/ultimate-spider-man-free-download/"
+        "title": "Arquivos",
+        "url": "https://pixeldrain.com/u/tnoT8mT7"
       }
     ],
     "well-dweller": [
@@ -264,7 +259,12 @@
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://gofile.io/d/P0X8DdxS"
+        "url": "https://gofile.io/d/zE7nMBq7"
+      },
+      {
+        "type": "other",
+        "title": "Arquivo XCI",
+        "url": "https://romsnsbr.com/rom-de-switch/the-legend-of-zelda-breath-of-the-wild/"
       }
     ],
     "zelda-links-awakening": [
@@ -384,8 +384,8 @@
     "Garry's-Mod": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://steamrip.com/garrys-mod-free-download-2f/"
+        "title": "Arquivos",
+        "url": "https://pixeldrain.com/u/f8ZCps3W"
       }
     ],
     "persona-5": [
@@ -640,23 +640,18 @@
     "GTA-IV": [
       {
         "type": "other",
-        "title": "Arquivos (ISO)",
-        "url": "https://www.mediafire.com/file/m0boo7891piop7z/EXTRACT+IV+(USA).zip/file?dkey=xhbm8dotg13&r=436&action=check"
+        "title": "DLCs + ROMs traduzidos",
+        "url": "https://jpst.it/5mXLU"
       },
       {
         "type": "other",
         "title": "Atualização",
-        "url": "https://devuploads.com/alswxaahkxx9"
+        "url": "https://www.mediafire.com/file/t6w5njd0bai4h6w/TU_1A581VI_000000K000000.0000000000205/file"
       },
       {
         "type": "other",
-        "title": "Arquivo para execução GTA 4",
+        "title": "ROM sem tradução",
         "url": "https://www.mediafire.com/file/m0boo7891piop7z/EXTRACT+IV+(USA).zip/file?dkey=9o3zlh9rswe&r=1485&action=check"
-      },
-      {
-        "type": "other",
-        "title": "Keyboard PC",
-        "url": "https://github-store.org/app?repo=klausw/hackerskeyboard"
       }
     ],
     "mario-kart-64": [
@@ -765,8 +760,8 @@
       },
       {
         "type": "other",
-        "title": "Keys(se precisar)",
-        "url": "https://drive.google.com/file/d/1zWfc4nMOogvFbm0F6TepDI8jpKAshkOg/view?usp=sharing"
+        "title": "KEYS",
+        "url": "https://www.mediafire.com/folder/purzakkcjru6g/Keys_Dark_Souls_Remastered"
       }
     ],
     "Castlevania-Curse-of-Darkness": [
@@ -1164,15 +1159,15 @@
     "Asphalt-Urban-GT-2": [
       {
         "type": "other",
-        "title": "Traduzido em USA e Europa+Dados",
-        "url": "https://romsfun.com/download/asphalt-urban-gt-2-2-178343/2"
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file/r4nwp0c3cyrx84x/Asphalt_-_Urban_GT_2_(EUR)_PSP.7z/file"
       }
     ],
     "barony": [
       {
         "type": "other",
         "title": "Dados do jogo",
-        "url": "https://drive.google.com/file/d/15L8mFI8XDDr795TA5f_i9SmDMtIO-G04/view?usp=drivesdk"
+        "url": "https://pixeldrain.com/u/TURTVSFK"
       }
     ],
     "Bioshock-Classic-PC": [
@@ -1698,15 +1693,15 @@
     "PES-5": [
       {
         "type": "other",
-        "title": "Game Europa",
-        "url": "https://coolrom.com/roms/xbox/77108/Pro_Evolution_Soccer_5_(Europe).php"
+        "title": "ROM",
+        "url": "https://short.do/eAHdIo"
       }
     ],
     "PES-6": [
       {
         "type": "other",
         "title": "Game Europa",
-        "url": "https://coolrom.com/roms/psp/47465/Pro_Evolution_Soccer_6_(Europe).php"
+        "url": "https://pixeldrain.com/u/98KTEehr"
       }
     ],
     "Gran-Turismo-3": [
@@ -1719,8 +1714,8 @@
     "Pro-Evolution-Soccer-2018": [
       {
         "type": "other",
-        "title": "Game Europe",
-        "url": "https://coolrom.com/roms/xbox360/73308/Pro_Evolution_Soccer_2018_(Europe)_(En,Fr,It,De).php"
+        "title": "ROM",
+        "url": "https://pixeldrain.com/u/XCwHsmoV"
       }
     ],
     "Persona-4-Golden": [
@@ -1820,7 +1815,7 @@
       {
         "type": "other",
         "title": "Game",
-        "url": "https://steamrip.com/ftl-faster-than-light-free-download/"
+        "url": "https://pixeldrain.com/u/JbeRgMLa"
       }
     ],
     "Metal-Gear-Solid-2-HD": [
@@ -1833,8 +1828,11 @@
     "gta-iii-re3": [
       {
         "type": "other",
-        "title": "Game",
-        "url": "https://steamrip.com/grand-theft-auto-iii-free-download/"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/u/gnR3PVoZ"
       },
       {
         "type": "other",
@@ -1846,14 +1844,14 @@
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/pzl8iatexmvza5n/Banished.zip/file&expire=1796426578&filename=Banished.v1.0.7.zip"
+        "url": "https://www.mediafire.com/file/r8bpo5utknrfk7l/Openba.rar/file"
       }
     ],
     "Prince-of-Persia-Warrior-Within": [
       {
         "type": "other",
         "title": "Game",
-        "url": "https://steamrip.com/prince-of-persia-warrior-within-free-download/"
+        "url": "https://pixeldrain.com/u/WtQ6dtB6"
       }
     ],
     "Prince-of-Persia-The-Two-Thrones": [
@@ -2142,7 +2140,7 @@
       {
         "type": "other",
         "title": "Game",
-        "url": "https://steamrip.com/call-of-duty-black-ops-free-download-2b/"
+        "url": "https://gofile.io/d/9Oq7xh"
       }
     ],
     "WWE-SmackDown-vs.-Raw-2011": [
@@ -2156,12 +2154,12 @@
       {
         "type": "other",
         "title": "Prince of Persia: Warrior Within",
-        "url": "https://steamrip.com/prince-of-persia-warrior-within-free-download/"
+        "url": "https://pixeldrain.com/u/WtQ6dtB6"
       },
       {
         "type": "other",
         "title": "Prince of Persia: The Sands of Time",
-        "url": "https://steamrip.com/prince-of-persia-the-sands-of-time-free-download/"
+        "url": "https://pixeldrain.com/u/yuoFetyF"
       },
       {
         "type": "other",
@@ -2173,17 +2171,17 @@
       {
         "type": "other",
         "title": "1",
-        "url": "https://romsfun.com/download/dark-souls-3-47895/5"
+        "url": "https://pixeldrain.com/u/K6YLdP7U"
       },
       {
         "type": "other",
-        "title": "2",
-        "url": "https://romsfun.com/download/dark-souls-ii-2-48791/2"
+        "title": "2 (Disc1)",
+        "url": "https://www.mediafire.com/file/me5oucve334gdvm/Dark+Souls+II+-+Scholar+of+the+First+Sin+(USA,+Europe)+(En,Fr,Es,Pt)+(Disc+1).iso/file?action=check"
       },
       {
         "type": "patch",
-        "title": "2 (addon)",
-        "url": "https://romsfun.com/download/dark-souls-ii-2-48791/3"
+        "title": "2 (disc2)",
+        "url": "https://www.mediafire.com/file/iuoc84l2zi2bso9/Dark+Souls+II+-+Scholar+of+the+First+Sin+(USA,+Europe)+(En,Fr,Es,Pt)+(Disc+2).iso/file"
       }
     ],
     "Dead-Space-Mobile": [
