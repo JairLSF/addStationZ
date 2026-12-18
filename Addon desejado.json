@@ -1,5 +1,5 @@
 {
-  "name": "60-repositorio-addon",
+  "name": "61-repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -8,19 +8,9 @@
         "url": "https://vimm.net/vault/128041"
       },
       {
-        "type": "other",
-        "title": "Arquivos necessários adicionais",
-        "url": "https://www.mediafire.com/file/1fbcwvlojpo8o8a/Arquivos+Necess%C3%A1rios.zip/file"
-      },
-      {
         "type": "translation",
         "title": "Tradução PT-BR",
         "url": "https://www.mediafire.com/file/4fcont659165wuo/PTBR.zip/file"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://www.mediafire.com/file/vwxl0lzc6t57orj/game_%2B_keys.zip/file"
       },
       {
         "type": "other",
@@ -404,14 +394,19 @@
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://devuploads.com/o8jypsmrsfvn"
+        "url": "https://www.mediafire.com/file/rhvh651wdcqnhqg/The_Legend_of_Zelda_%25E2%2580%2593_Twilight_Princess_%2528BR%2529.gcm/file"
+      },
+      {
+        "type": "other",
+        "title": "Textures HD",
+        "url": "https://www.mediafire.com/file/iuhaakd7j81k6of/ZTP_4K_3.0c_%25281080p%252C_Dusk_Mobile_Version%2529.zip/file"
       }
     ],
     "Digimon-World-4": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://romsfun.com/roms/xbox/digimon-world-4-3.html"
+        "title": "ROM",
+        "url": "https://pixeldrain.com/u/tNtiRa17"
       }
     ],
     "jet-set-radio-future": [
@@ -464,51 +459,26 @@
     "zelda-tears-of-the-kingdom": [
       {
         "type": "other",
-        "title": "Arquivos (parte .zip)",
-        "url": "https://www.mediafire.com/file/gp2iqvyspqo0gly"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos (parte .z01)",
-        "url": "https://www.mediafire.com/file/x3akml7xyectzgs"
+        "title": "Arquivo",
+        "url": "https://gofile.io/d/i57qFktr"
       }
     ],
     "zelda-ocarina-of-time": [
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/k99aipc57311m9q"
+        "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-ocarina-of-time"
       },
       {
         "type": "other",
         "title": "Prodkeys",
         "url": "https://prodkeys.net/eden-prod-keys-update-7/"
-      },
-      {
-        "type": "other",
-        "title": "ZELDA OCARINA OF TIME PT BR BÔNUS MASTER QUEST",
-        "url": "https://gofile.io/d/kUax9Q76"
-      },
-      {
-        "type": "other",
-        "title": "ZELDA OCARINA OF TIME CLÁSSICO INGLÊS ORIGINAL",
-        "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-ocarina-of-time/"
-      },
-      {
-        "type": "other",
-        "title": "ZELDA OCARINA OF TIME em inglês",
-        "url": "https://www.mediafire.com/file/g4ixsur0ndpylzl/Legend+of+Zelda,+The_+Ocarina+of+Time.zip/file"
-      },
-      {
-        "type": "other",
-        "title": "ZELDA OCARINA OF TIME PT BR",
-        "url": "https://www.mediafire.com/file/79dd3mf58vqjv57/Redux+e+Master+Quest+(BR)+(www.romsportugues.com).7z/file"
       }
     ],
     "zelda-majoras-mask": [
       {
         "type": "other",
-        "title": "ROM EM INGLÊS",
+        "title": "ROM",
         "url": "https://www.romsgames.net/nintendo-64-rom-legend-of-zelda-the-majoras-mask/"
       }
     ],
@@ -626,15 +596,15 @@
     "burnout-revenge": [
       {
         "type": "other",
-        "title": "Dados",
-        "url": "https://romsfun.com/download/burnout-revenge-2-47712/7"
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file_premium/0meqz5qce8gqdr6/Burnout_Revenge_%28Europe%29_%28En%2CEs%2CNl%2CSv%2CFi%29.iso/file"
       }
     ],
     "Dragon Ball Budokai 3-HD": [
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://romsfun.com/download/dragon-ball-z-budokai-hd-collection-2-96389/2"
+        "url": "https://pixeldrain.com/u/NWryydwL"
       }
     ],
     "GTA-IV": [
@@ -890,12 +860,17 @@
       {
         "type": "other",
         "title": "Dados:",
-        "url": "https://shty.in/in0QWO"
+        "url": "https://www.mediafire.com/file/ww2i4005aiskfmd/MHGU_PTBR_V1.1.zip/file"
       },
       {
         "type": "translation",
         "title": "Tradução Pt-br",
         "url": "https://www.mediafire.com/file/ww2i4005aiskfmd/MHGU_PTBR_V1.1.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "Fork Recomp",
+        "url": "https://github-store.org/app?repo=morerokk/MHGURecomp"
       }
     ],
     "Doom-2016": [
@@ -929,7 +904,7 @@
     "zelda-the-minish-cap": [
       {
         "type": "other",
-        "title": "Jogo traduzido",
+        "title": "Game",
         "url": "https://gofile.io/d/sj1VX1"
       }
     ],
@@ -955,8 +930,8 @@
       },
       {
         "type": "other",
-        "title": "BANJO & KAZZOIE",
-        "url": "https://romsfun.com/download/banjo-kazooie-banjo-to-kazooie-no-daibouken-9623"
+        "title": "ROM",
+        "url": "https://pixeldrain.com/u/5xPrcU88"
       }
     ],
     "Super-Mario-64": [
@@ -1180,8 +1155,8 @@
     "burnout-3-takedown": [
       {
         "type": "other",
-        "title": "Dados do Jogo(USA)",
-        "url": "https://romsfun.com/download/burnout-3-takedown-13000/9"
+        "title": "Arquivos",
+        "url": "https://shty.in/F0qThU"
       }
     ],
     "Call-Of-Duty": [
@@ -2182,6 +2157,11 @@
         "type": "patch",
         "title": "2 (disc2)",
         "url": "https://www.mediafire.com/file/iuoc84l2zi2bso9/Dark+Souls+II+-+Scholar+of+the+First+Sin+(USA,+Europe)+(En,Fr,Es,Pt)+(Disc+2).iso/file"
+      },
+      {
+        "type": "other",
+        "title": "3 - Dark Souls III",
+        "url": "https://gofile.io/d/wpjkKtVU"
       }
     ],
     "Dead-Space-Mobile": [
@@ -2350,7 +2330,7 @@
       {
         "type": "other",
         "title": "ISO USA XBOX 360",
-        "url": "https://gofile.io/d/9fabUEem"
+        "url": "https://pixeldrain.com/u/n2cQRN9X"
       }
     ],
     "American-McGee's-Alice-Re-Remaster": [
