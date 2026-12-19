@@ -1,5 +1,5 @@
 {
-  "name": "63_repositorio-addon",
+  "name": "63_repositorio-addon_fix",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -33,18 +33,11 @@
     "rayman-origins": [
       {
         "type": "other",
-        "title": "Addon Arquivos do Jogo",
-        "url": "https://megadb.net/bvm1mddg4vqf?pt=aTc2b3F3OU5mYS9ZQmZ5Q1B3SGNrM0JpVjFsSFNUSjJlSFV2TlZweWMyNUdkV3BUYmtFOVBRPT0%3D"
-      },
-      {
-        "type": "manual",
-        "title": "Game lite",
-        "url": "https://www.mediafire.com/file/rw4ma4stpcwhxhc/RaymanOrigins-lite.zip/file"
-      },
-      {
-        "type": "other",
-        "title": "Versão full",
-        "url": "https://www.mediafire.com/file/1she9gelcdi9h86/RO-XEX.rar/file"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/u/hrEBu8if"
       }
     ],
     "celeste": [
