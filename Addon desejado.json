@@ -1,5 +1,5 @@
 {
-  "name": "62_repositorio-addon-fix",
+  "name": "63_repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -669,7 +669,7 @@
     "gta-vice-city-stories": [
       {
         "type": "other",
-        "title": "Arquibo",
+        "title": "Arquivos",
         "url": "https://www.mediafire.com/file/4frdenz1m6nqt52/VICE_CITY_PSP_V3.rar/file"
       }
     ],
@@ -2421,13 +2421,8 @@
       },
       {
         "type": "other",
-        "title": "Versão com ícone original do game",
-        "url": "https://github-store.org/app?repo=gtasapc/gtasapc"
-      },
-      {
-        "type": "other",
-        "title": "Keyboard PC",
-        "url": "https://github-store.org/app?repo=klausw/hackerskeyboard"
+        "title": "APK MOD MENU",
+        "url": "https://www.mediafire.com/folder/i9iz6u1jdpb41/GTA_SAN_ANDREAS_PC_FOR_ANDROID"
       }
     ],
     "LEGO-Batman-The-Videogame": [
