@@ -1,21 +1,11 @@
 {
-  "name": "63_repositorio-addon_fix",
+  "name": "64_repositorio-addon_fix",
   "games": {
     "Zelda-Wind-Waker": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://vimm.net/vault/128041"
-      },
-      {
-        "type": "translation",
-        "title": "Tradução PT-BR",
-        "url": "https://www.mediafire.com/file/4fcont659165wuo/PTBR.zip/file"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos (alternativo)",
-        "url": "https://www.mediafire.com/file/nsi5fb4k8mf865t"
+        "title": "Arquivos com tradução PT-BR + keys",
+        "url": "https://www.mediafire.com/file/vwxl0lzc6t57orj/game_%252B_keys.zip/file"
       }
     ],
     "rayman-legends": [
@@ -1683,7 +1673,12 @@
       {
         "type": "other",
         "title": "ROM",
-        "url": "https://pixeldrain.com/u/XCwHsmoV"
+        "url": "https://www.mediafire.com/file/stn2msb4g7jsxew/PES_2018_PT-BR_%2528TriploPlay_BR%2529.zip/file?action=check&dkey=oszxqhv470a&r=479"
+      },
+      {
+        "type": "other",
+        "title": "Patch tema 2027",
+        "url": "https://download2438.mediafire.com/x3vkdrl4y2xgGo9xm42mxwsYS0wmLH2YCkbehqBTcnnEr_aWeprHMbg3mJG0NH10Pb3bIRB5G7BzLsodZQ7p188kaLC0iGPyGr3h-ZTqyqnWsb5WQffFduQcz-wb_BPP9TtbMLgAvGF2cbMJFv3q3WPAPmmGHITmvhH_Pe_Y5Q_B-BrZ/yg58ye0u2r4gmr7/content.rar"
       }
     ],
     "Persona-4-Golden": [
