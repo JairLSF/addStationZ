@@ -1,5 +1,5 @@
 {
-  "name": "64_repositorio-addon_fix",
+  "name": "65_repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -84,6 +84,11 @@
         "type": "other",
         "title": "Drivers Turnip",
         "url": "https://gamenative.app/drivers/"
+      },
+      {
+        "type": "other",
+        "title": "Driver Mali PANVK",
+        "url": "https://github.com/wonderkast02/panvk-g720-kbase-csf/releases"
       }
     ],
     "goldeneye-007": [
@@ -1182,8 +1187,21 @@
     "Forza-Horizon-1": [
       {
         "type": "other",
-        "title": "Dados do jogo: clique no premium",
-        "url": "https://coolrom.com/roms/xbox360/72117/Forza_Horizon.php"
+        "title": {
+          "pt": "Arquivo",
+          "en": "File"
+        },
+        "url": "https://www.mediafire.com/file/sri36saitumg9ls/base.7z/file?dkey=u16puly5pph&r=25&action=check"
+      },
+      {
+        "type": "other",
+        "title": "MALI DRIVER PANKV",
+        "url": "https://github.com/wonderkast02/panvk-g720-kbase-csf/releases"
+      },
+      {
+        "type": "other",
+        "title": "Turnip Drivers",
+        "url": "https://gamenative.app/drivers/"
       }
     ],
     "blue-dragon": [
@@ -2456,6 +2474,16 @@
         "type": "video",
         "title": "Dublado PT-BR",
         "url": "https://youtu.be/8japTkGsPIM"
+      }
+    ],
+    "Hollow-Knight-Silksong": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://gofile.io/d/4Ndg71qU"
       }
     ]
   },
