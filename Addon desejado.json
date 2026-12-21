@@ -1,5 +1,5 @@
 {
-  "name": "65_repositorio-addon",
+  "name": "66_repositorio-addon",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -272,13 +272,8 @@
     "NFS-mw": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
+        "title": "Arquivos",
         "url": "https://pixeldrain.com/u/Z1F4gJvB?fbclid=IwdGRjcAVNTfljbGNrBU1N8WV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEeltxWWYqbGlwktRqAlBTXNQyr1pS8kOTIinTLPNPgCvOniPS4i5yZ4cOL1tE_aem_dcTRCQsUz7PIVMUN7b_z-A"
-      },
-      {
-        "type": "other",
-        "title": "Arquivo para execução",
-        "url": "https://drive.google.com/file/d/1riQJq9yzGuUEWv1YCwRHTnPNf3vC0C4B/view"
       }
     ],
     "Naruto-Boruto-Connections": [
@@ -553,6 +548,11 @@
         "type": "other",
         "title": "Arquivos",
         "url": "https://www.mediafire.com/file/p20bnk08z8kat7u"
+      },
+      {
+        "type": "other",
+        "title": "Patch",
+        "url": "https://www.mediafire.com/file/775wzv2d8gunro1/nfsu-patch14.exe/file"
       }
     ],
     "Halo Combat Evolved": [
@@ -1134,8 +1134,8 @@
     "Need-for-Speed-Most-Wanted-PC-Version": [
       {
         "type": "other",
-        "title": "Dados do jogo",
-        "url": "https://dl.xh.ax/d/mkl161mmd7qw?v=wY9lVKzFDxcx99wV96-DFjCvv9NYRnhxj0L4TreRmO7yp9LWNSlv6t9ZXLd0bYuD1Hds975s0i2PAwBfxtMZbXqFquQP1HAKwnal0hGAAdJjyMXGRUeLR04DZHWQtAYaqDkO6buPEGzfjgOPdWzPXZmTOXyOjuYjYVDcWW2qnYFTxMGQ7W5x-eQv9S4FIdivnRTek8FSQM_6zQ0TpcBFD_lXLCQhsZOO0hv-cudWG3IhVHpYSug"
+        "title": "Dados do game",
+        "url": "https://vikingfile.com/f/gdIqPlxMkpAKwnal0hGAAdJjyMXGRUeLR04DZHWQtAYaqDkO6buPEGzfjgOPdWzPXZmTOXyOjuYjYVDcWW2qnYFTxMGQ7W5x-eQv9S4FIdivnRTek8FSQM_6zQ0TpcBFD_lXLCQhsZOO0hv-cudWG3IhVHpYSug"
       }
     ],
     "shovel-knight-treasure-trove": [
@@ -1347,8 +1347,13 @@
     "nfs-underground-2": [
       {
         "type": "translation",
-        "title": "Dados do Jogo+PT-BR",
-        "url": "https://www.mediafire.com/file/qnigz79j15gmjlc/Need_for_Speed_-_Underground_2.zip/file?action=check"
+        "title": "Dados do game",
+        "url": "https://www.mediafire.com/file/f7nsp2uesrztek1/nfsu2.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "Dublado PT-BR",
+        "url": "https://www.mediafire.com/file/4785zb48krlnaw2/NFSU2+DUBLADO+3.0.7z/file"
       }
     ],
     "Final-Fantasy-IX-(2000)": [
