@@ -550,7 +550,7 @@
         "url": "https://www.mediafire.com/file/p20bnk08z8kat7u"
       },
       {
-        "type": "other",
+        "type": "patch",
         "title": "Patch",
         "url": "https://www.mediafire.com/file/775wzv2d8gunro1/nfsu-patch14.exe/file"
       }
@@ -1346,12 +1346,12 @@
     ],
     "nfs-underground-2": [
       {
-        "type": "translation",
+        "type": "other",
         "title": "Dados do game",
         "url": "https://www.mediafire.com/file/f7nsp2uesrztek1/nfsu2.zip/file"
       },
       {
-        "type": "other",
+        "type": "translation",
         "title": "Dublado PT-BR",
         "url": "https://www.mediafire.com/file/4785zb48krlnaw2/NFSU2+DUBLADO+3.0.7z/file"
       }
@@ -2461,6 +2461,11 @@
         "type": "video",
         "title": "Dublado PT-BR",
         "url": "https://youtu.be/8japTkGsPIM"
+      },
+      {
+        "type": "other",
+        "title": "Tradução PT-BR",
+        "url": "https://www.mediafire.com/file/oif8ts612ywffp4/traducao-bully-pt-br-v0.1.0.zip/file"
       }
     ],
     "Hollow-Knight-Silksong": [
