@@ -1,5 +1,5 @@
 {
-  "name": "66_repositorio-addon",
+  "name": "69-addon-repositório",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -685,8 +685,8 @@
     "Dark-Souls-Remastered": [
       {
         "type": "other",
-        "title": "Game Pasta:",
-        "url": "https://gofile.io/d/GXWFtsTT"
+        "title": "》 Game Pasta 《",
+        "url": "https://shty.in/0EeGiK"
       },
       {
         "type": "other",
@@ -703,7 +703,7 @@
       {
         "type": "other",
         "title": "Game link",
-        "url": "https://romsfun.com/roms/xbox/castlevania-curse-of-darkness-2.html"
+        "url": "https://pixeldrain.com/u/uf5JKTFD"
       }
     ],
     "shadow-of-the-colossus": [
@@ -2476,6 +2476,67 @@
           "en": "Files"
         },
         "url": "https://gofile.io/d/4Ndg71qU"
+      }
+    ],
+    "007-From-Russia-With-Love": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://shty.in/5e85lz"
+      }
+    ],
+    "Crash-Bandicoot": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://shty.in/2BfQi2"
+      }
+    ],
+    "Crash-Bandicoot-The-Huge-Adventure": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file/p5pls974yr9zose/Crash+Bandicoot+XS+(Europe)+(En,Fr,De,Es,It,Nl).gba/file"
+      }
+    ],
+    "Crash-Bash": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file/r0t1jl39spxhvnx/Crash+Bash.7z/file"
+      }
+    ],
+    "Silent-Hill": [
+      {
+        "type": "other",
+        "title": "ROM traduzido PT-BR",
+        "url": "https://gofile.io/d/4NZvXh"
+      },
+      {
+        "type": "other",
+        "title": "Dublado PT-BR",
+        "url": "https://gofile.io/d/Cqmvnl"
+      }
+    ],
+    "The-Legend-of-Zelda-Ocarina-of-Time-3D": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file_premium/e3ghgzb9xb6hofw/Legend_of_Zelda%252C_The_-_Ocarina_of_Time_3D_%2528USA%2529_%2528En%252CFr%252CEs%2529_%2528Rev_1%2529.3ds/file"
+      }
+    ],
+    "Zelda-Majora’s-Mask-3D": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file_premium/az4bet2162f8fhs/Legend_of_Zelda%252C_The_-_Majora%2527s_Mask_3D_%2528USA%2529_%2528En%252CFr%252CEs%2529_%2528Rev_1%2529.3ds/file"
+      }
+    ],
+    "twisted-metal-4": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://www.mediafire.com/file_premium/uzsxjhn34nbh752/Twisted_Metal_4_%2528USA%2529.zip/file"
       }
     ]
   },
