@@ -839,8 +839,8 @@
     "MHGU": [
       {
         "type": "other",
-        "title": "Dados:",
-        "url": "https://www.mediafire.com/file/ww2i4005aiskfmd/MHGU_PTBR_V1.1.zip/file"
+        "title": "Arquivos Do Jogo",
+        "url": "https://www.mediafire.com/file_premium/msnpmar7xip50c1/MH_STATION.zip/file"
       },
       {
         "type": "translation",
@@ -851,11 +851,6 @@
         "type": "other",
         "title": "Fork Recomp",
         "url": "https://github-store.org/app?repo=morerokk/MHGURecomp"
-      },
-      {
-        "type": "other",
-        "title": "Arquivos Do Jogo",
-        "url": "https://www.mediafire.com/file_premium/msnpmar7xip50c1/MH_STATION.zip/file"
       }
     ],
     "Doom-2016": [
