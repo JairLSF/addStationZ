@@ -2202,9 +2202,12 @@
     ],
     "Diablo-II-Resurrected": [
       {
-        "type": "video",
-        "title": "Gameplay",
-        "url": "https://youtu.be/FAaQwZQGUo0"
+        "type": "other",
+        "title": {
+          "pt": "Arquivo",
+          "en": "File"
+        },
+        "url": "https://www.mediafire.com/file_premium/64085130334eft7/S2X.zip/file"
       }
     ],
     "hytale": [
