@@ -1,6 +1,13 @@
 {
-  "name": "72-addon-repositório",
+  "name": "addon-75-repositório",
   "games": {
+    "roblox-studio": [
+      {
+        "type": "other",
+        "title": "Rustudio Atualizado (Roblox Studio MOBA)",
+        "url": "https://web.rustudio.org/mobile"
+      }
+    ],
     "Zelda-Wind-Waker": [
       {
         "type": "other",
