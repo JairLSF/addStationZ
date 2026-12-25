@@ -1,5 +1,5 @@
 {
-  "name": "addon-75-repositório",
+  "name": "addon-77-repositório",
   "games": {
     "roblox-studio": [
       {
@@ -2593,6 +2593,28 @@
           "en": "Files"
         },
         "url": "https://pixeldrain.com/u/jNiAM1hj"
+      }
+    ],
+    "uncharted-the-nathan-drake-collection": [
+      {
+        "type": "other",
+        "title": "ROM",
+        "url": "https://gofile.io/d/1MvjDtw3"
+      }
+    ],
+    "undertale-underdroid": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://www.mediafire.com/file/oc4wizha7arhh02/Undertale_-_Steam_4279148.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "Tradução PT-BR",
+        "url": "https://www.mediafire.com/file/q7fv7pwsyhs5lkc/undertale_data_PT-BR_ALTERNATIVO.zip/file"
       }
     ]
   },
