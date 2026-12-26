@@ -1,5 +1,5 @@
 {
-  "name": "addon-77-repositório",
+  "name": "addon-78-repositório",
   "games": {
     "roblox-studio": [
       {
@@ -443,8 +443,8 @@
     "MK-Armageddon": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://gofile.io/d/pYP4BMd8"
+        "title": "ROM",
+        "url": "https://pixeldrain.com/u/J45QAKyV"
       }
     ],
     "dragon-ball-burst-limit": [
@@ -2323,18 +2323,11 @@
     "shinobi-art-of-vengeance": [
       {
         "type": "other",
-        "title": "Base Game",
-        "url": "https://akirabox.com/b5OzdRR28mB8/file"
-      },
-      {
-        "type": "patch",
-        "title": "Update Game",
-        "url": "https://pixeldrain.com/u/5jbbbeSm"
-      },
-      {
-        "type": "other",
-        "title": "Keys",
-        "url": "https://www.dropbox.com/scl/fi/n95ix5sannlvb7sf0c9qr/ProdKeys.NET-v22.5.0.zip?rlkey=uafkgrfgeyhru8jehobrle265&st=yd7lj2df&dl=1"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/l/hgJo8zVT"
       }
     ],
     "Gravity-Rush": [
