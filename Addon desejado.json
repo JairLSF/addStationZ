@@ -1,5 +1,5 @@
 {
-  "name": "addon-80-repositório",
+  "name": "addon-80-repositório_fix",
   "games": {
     "roblox-studio": [
       {
@@ -2454,16 +2454,18 @@
     "Fallout-3+NEW-VEGAS": [
       {
         "type": "other",
-        "title": "Fallout 3 + New Vegas",
-        "url": "https://pixeldrain.com/l/AMNV6Dkh"
+        "title": "3 (Español full game)",
+        "url": "https://www.mediafire.com/file/6zhdtdxexd2mvv7/Fallout+3+GOTY+ESP.rar/file"
       },
       {
         "type": "other",
-        "title": {
-          "pt": "Correções",
-          "en": "Patches"
-        },
-        "url": "https://www.mediafire.com/folder/bb55f13l7z0m4/Fallout_patches"
+        "title": "NV (Español full game)",
+        "url": "https://gofile.io/d/vWCBWMQM"
+      },
+      {
+        "type": "patch",
+        "title": "Tradução PT-BR",
+        "url": "https://www.mediafire.com/file/j4azaiplhnd9ljd/Tradução+PT-BR+FALLOUT+3+&+NEW+VEGAS.7z/file"
       }
     ],
     "Bully": [
@@ -2619,7 +2621,7 @@
     ],
     "naruto-storm-fierce": [
       {
-        "type": "other",
+        "type": "video",
         "title": "TUTORIAL",
         "url": "https://youtu.be/Lvbd3LSyx4s"
       }
