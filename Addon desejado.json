@@ -1,5 +1,5 @@
 {
-  "name": "addon-79-repositório_fix",
+  "name": "addon-80-repositório",
   "games": {
     "roblox-studio": [
       {
@@ -2622,6 +2622,27 @@
         "type": "other",
         "title": "TUTORIAL",
         "url": "https://youtu.be/Lvbd3LSyx4s"
+      }
+    ],
+    "super-meat-boy": [
+      {
+        "type": "other",
+        "title": "Arquivos do Jogo",
+        "url": "https://www.mediafire.com/file_premium/uxmaf83j6qo8xud/Super_Meat_Boy%2521_%2528PCSE00769%2529.zip/file"
+      }
+    ],
+    "spelunky": [
+      {
+        "type": "other",
+        "title": "Arquivos do Jogo",
+        "url": "https://www.mediafire.com/file_premium/4txaju8f4uzrye7/Spelunky_%2528PCSE00288%2529.zip/file"
+      }
+    ],
+    "street-fighter-x-tekken-vita": [
+      {
+        "type": "other",
+        "title": "Arquivos do Jogo",
+        "url": "https://www.mediafire.com/file_premium/8l9idjy2d5pr37r/Street_Fighter_X_Tekken_%2528PCSE00005%2529.zip/file"
       }
     ]
   },
