@@ -1,5 +1,5 @@
 {
-  "name": "addon-78-repositório-build_2",
+  "name": "addon-79-repositório",
   "games": {
     "roblox-studio": [
       {
@@ -1755,11 +1755,8 @@
     "ultra-street-fighter-iv": [
       {
         "type": "other",
-        "title": {
-          "pt": "Arquivos",
-          "en": "Files"
-        },
-        "url": "https://gofile.io/d/HATfdof7"
+        "title": "GAME",
+        "url": "https://www.mediafire.com/file/zyka5wqfw5988wz/USFIV-android.zip/file?action=check"
       }
     ],
     "the-dishwasher-dead-samurai": [
@@ -2613,11 +2610,11 @@
         "url": "https://www.mediafire.com/file/q7fv7pwsyhs5lkc/undertale_data_PT-BR_ALTERNATIVO.zip/file"
       }
     ],
-    "naruto-storm-fierce": [
+    "rayman-legends-vita": [
       {
-        "type": "video",
-        "title": "TUTORIAL",
-        "url": "https://youtu.be/Lvbd3LSyx4s"
+        "type": "other",
+        "title": "Arquivo do jogo",
+        "url": "https://www.mediafire.com/file/xw2loruztmun0c9/Rayman+Legends+(PCSE00277)+(NTSC).7z/file"
       }
     ]
   },
