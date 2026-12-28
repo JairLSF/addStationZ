@@ -1,5 +1,5 @@
 {
-  "name": "addon-80-repositório_fix",
+  "name": "addon-81-repositório-Build1",
   "games": {
     "roblox-studio": [
       {
@@ -1410,57 +1410,77 @@
       {
         "type": "other",
         "title": "(Gamecube)Dragon Ball Z Budokai 2 USA",
-        "url": "https://romsfun.com/download/dragonball-z-budokai-2-2-47243/2"
+        "url": "https://www.mediafire.com/file_premium/55u6ei9o43pc6d2/Dragon_Ball_Z_-_Budokai_2_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(Gamecube) Dragon Ball Z Budokai USA",
-        "url": "https://romsfun.com/download/dragon-ball-z-budokai-29376/2"
+        "url": "https://www.mediafire.com/file/zjysibpo2k4gx96/Dragon+Ball+Z+-+Budokai+(USA).zip/file"
       },
       {
         "type": "other",
         "title": "(Gamecube) Dragon Ball Z: Sagas",
-        "url": "https://romsfun.com/download/dragon-ball-z-sagas-29070/1"
+        "url": "https://www.mediafire.com/file_premium/2mhjy5s02qdnfm2/Dragon_Ball_Z_-_Sagas_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(GBA) Dragon Ball Z: Supersonic Warriors USA",
-        "url": "https://romsfun.com/download/dragonball-z-supersonic-warriors-29567/2"
+        "url": "https://www.mediafire.com/file_premium/95xca5w09y1ef3z/Dragon_Ball_Z_-_Supersonic_Warriors_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(GBA) Dragon Ball Z – Taiketsu",
-        "url": "https://romsfun.com/download/dragon-ball-z-taiketsu-32135/2"
+        "url": "https://www.mediafire.com/file_premium/xajvnqs5ixv3wna/Dragon_Ball_Z_-_Taiketsu_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PSP) Dragon Ball Z: Tenkaichi Tag Team",
-        "url": "https://romsfun.com/download/dragon-ball-z-tenkaichi-tag-team-1-11116/2"
+        "url": "https://www.mediafire.com/file_premium/e6fr09r35e5tziq/Dragon_Ball_Z_-_Tenkaichi_Tag_Team_%2528USA%2529_%2528EnFrEs%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PSP) Dragon Ball Z: Shin Budokai: Another Road",
-        "url": "https://romsfun.com/download/dragon-ball-z-shin-budokai-another-road-11164/1"
+        "url": "https://www.mediafire.com/file_premium/bo45r77dmnylxlp/Dragon_Ball_Z_-_Shin_Budokai_-_Another_Road_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PSP) Dragon Ball Z: Shin Budokai",
-        "url": "https://romsfun.com/download/dragon-ball-z-shin-budokai-11128/3"
+        "url": "https://www.mediafire.com/file_premium/phataj7chx0eped/Dragon_Ball_Z_-_Shin_Budokai_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PSP) Ridge Racers 2",
-        "url": "https://romsfun.com/download/ridge-racers-2-14546/3"
+        "url": "https://www.mediafire.com/file_premium/pw4bcid2x0qikdp/Ridge_Racer_2_%2528Europe_Australia%2529_%2528EnFrDeEsIt%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PS2) Dragon Ball Z: Infinite World",
-        "url": "https://romsfun.com/download/dragonball-z-infinite-world-14687/3"
+        "url": "https://www.mediafire.com/file_premium/wpfm7r62ydcf0rt/Dragon_Ball_Z_-_Infinite_World_%2528USA%2529.zip/file"
       },
       {
         "type": "other",
         "title": "(PS2) Super Dragon Ball Z",
-        "url": "https://romsfun.com/download/super-dragon-ball-z-89854/4"
+        "url": "https://www.mediafire.com/file_premium/apf4a9d60ow2i88/Super_Dragon_Ball_Z_%2528USA%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(PS2) YU YU HAKUSHO FOREVER",
+        "url": "https://www.mediafire.com/file_premium/d0in5ph1fqngt3v/Yuu_Yuu_Hakusho_Forever_%2528Japan%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(PSP) GUNDAM VS GUNDAM NEXT PLUS",
+        "url": "https://www.mediafire.com/file_premium/kelplu045yon8gb/Kidou_Senshi_Gundam_-_Gundam_vs._Gundam_Next_Plus_%2528Japan_Asia%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(PS2) NARUTO ULTIMATE NINJA 5",
+        "url": "https://www.mediafire.com/file_premium/junmkgqhq4xe580/Naruto_Shippuden_-_Ultimate_Ninja_5_%2528Europe%2529_%2528EnFrDeEsIt%2529.zip/file"
+      },
+      {
+        "type": "other",
+        "title": "(PSP) Bleach - Heat the Soul 7",
+        "url": "https://www.mediafire.com/file_premium/exihfz94u5p21at/Bleach_-_Heat_the_Soul_7_%2528Asia%2529.zip/file"
       }
     ],
     "Fallout-2": [
