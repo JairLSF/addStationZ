@@ -1,13 +1,6 @@
 {
-  "name": "addon-81-repositório-Build1",
+  "name": "meu_repositorio_82-release.son",
   "games": {
-    "roblox-studio": [
-      {
-        "type": "other",
-        "title": "Rustudio Atualizado (Roblox Studio MOBA)",
-        "url": "https://web.rustudio.org/mobile"
-      }
-    ],
     "Zelda-Wind-Waker": [
       {
         "type": "other",
@@ -38,11 +31,6 @@
       }
     ],
     "celeste": [
-      {
-        "type": "other",
-        "title": "Addons Arquivos do Jogo",
-        "url": "https://bzzhr.to/fr8u2g2cbyus"
-      },
       {
         "type": "other",
         "title": "Game:",
@@ -1385,11 +1373,21 @@
         "url": "https://www.mediafire.com/file/5fyhf0un0kewif8/FF9_APK%252BOBB_PT-BR.rar/file?action=check"
       }
     ],
+    "Hollow-Knight-Silksong": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://gofile.io/d/4Ndg71qU"
+      }
+    ],
     "final-fantasy-tactics-advance": [
       {
         "type": "other",
         "title": "Dados do jogo(USA)",
-        "url": "https://romsfun.com/download/final-fantasy-tactics-advance-3189/4"
+        "url": "https://www.mediafire.com/file/85bk1zz1w5aa5mq/Final+Fantasy+Tactics+Advance+(USA).gba/file"
       }
     ],
     "Lightning-Returns-Final-Fantasy-XIII": [
@@ -1502,6 +1500,21 @@
         "type": "other",
         "title": "Dados do jogo",
         "url": "https://www.mediafire.com/file/b9wz0548h25k7q5/FF8_APK%252BOBB_PT-BR.rar/file?action=check"
+      }
+    ],
+    "LEGO-Batman-The-Videogame": [
+      {
+        "type": "other",
+        "title": {
+          "pt": "Jogo",
+          "en": "Game"
+        },
+        "url": "https://gofile.io/d/gOqIY04W"
+      },
+      {
+        "type": "other",
+        "title": "Drivers Turnip",
+        "url": "https://gamenative.app/drivers/"
       }
     ],
     "Mario-Party-4": [
@@ -1713,7 +1726,7 @@
       {
         "type": "other",
         "title": "Game",
-        "url": "https://coolrom.com/roms/ps2/70253/Gran_Turismo_3_-_A-spec_(Europe,_Australia)_(En,Fr,De,Es,It).php"
+        "url": "https://www.mediafire.com/file/1qkb5m03o63udbz/Gran+Turismo+3+-+A-spec+(Europe,+Australia)+(En,Fr,De,Es,It).iso/file"
       }
     ],
     "Pro-Evolution-Soccer-2018": [
@@ -1883,6 +1896,13 @@
         "type": "other",
         "title": "ISO ROM US",
         "url": "https://archive.org/download/animal-crossing-usa/Animal%20Crossing%20%28USA%29.iso"
+      }
+    ],
+    "American-McGee's-Alice-Re-Remaster": [
+      {
+        "type": "other",
+        "title": "Full archive",
+        "url": "https://www.myabandonware.com/download/mnuy-american-mcgee-s-alice"
       }
     ],
     "Animal-Crossing-New-Horizons": [
@@ -2364,13 +2384,6 @@
         "url": "https://pixeldrain.com/u/n2cQRN9X"
       }
     ],
-    "American-McGee's-Alice-Re-Remaster": [
-      {
-        "type": "other",
-        "title": "Full archive",
-        "url": "https://www.myabandonware.com/download/mnuy-american-mcgee-s-alice"
-      }
-    ],
     "No, I'm-not-a-Human": [
       {
         "type": "other",
@@ -2456,21 +2469,6 @@
         "url": "https://www.mediafire.com/folder/i9iz6u1jdpb41/GTA_SAN_ANDREAS_PC_FOR_ANDROID"
       }
     ],
-    "LEGO-Batman-The-Videogame": [
-      {
-        "type": "other",
-        "title": {
-          "pt": "Jogo",
-          "en": "Game"
-        },
-        "url": "https://gofile.io/d/gOqIY04W"
-      },
-      {
-        "type": "other",
-        "title": "Drivers Turnip",
-        "url": "https://gamenative.app/drivers/"
-      }
-    ],
     "Fallout-3+NEW-VEGAS": [
       {
         "type": "other",
@@ -2508,14 +2506,11 @@
         "url": "https://www.mediafire.com/file/oif8ts612ywffp4/traducao-bully-pt-br-v0.1.0.zip/file"
       }
     ],
-    "Hollow-Knight-Silksong": [
+    "roblox-studio": [
       {
         "type": "other",
-        "title": {
-          "pt": "Arquivos",
-          "en": "Files"
-        },
-        "url": "https://gofile.io/d/4Ndg71qU"
+        "title": "Rustudio Atualizado (Roblox Studio MOBA)",
+        "url": "https://web.rustudio.org/mobile"
       }
     ],
     "007-From-Russia-With-Love": [
@@ -2668,7 +2663,7 @@
       }
     ]
   },
-  "description": "Arquivos de vários jogos / Files Games",
+  "description": "Arquivos de vários jogos/data files",
   "drivers": [
     {
       "title": "Turnip Drivers",
@@ -2678,6 +2673,10 @@
     {
       "title": "PanVK Mali",
       "url": "https://github.com/wonderkast02/panvk-g720-kbase-csf/releases"
+    },
+    {
+      "title": "PanVK mali g57",
+      "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver"
     }
   ]
 }
