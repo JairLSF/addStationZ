@@ -1,5 +1,5 @@
 {
-  "name": "addon-83-repositório-build_4",
+  "name": "addon-83-repositório-build_5",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -1185,7 +1185,7 @@
       {
         "type": "other",
         "title": "Dados do jogo",
-        "url": "https://ankergames.net/game/rain-world"
+        "url": "https://pixeldrain.com/u/58kieHtA"
       }
     ],
     "Banjo-Kazooie-Nuts-&-Bolts": [
@@ -1528,7 +1528,7 @@
           "pt": "Jogo",
           "en": "Game"
         },
-        "url": "https://gofile.io/d/gOqIY04W"
+        "url": "https://pixeldrain.com/u/Rkgnv2uP"
       },
       {
         "type": "other",
@@ -2416,13 +2416,8 @@
     "No, I'm-not-a-Human": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/z1asz1b4oup4iyu/game.zip/file"
-      },
-      {
-        "type": "other",
-        "title": "Drivers Turnip",
-        "url": "https://gamenative.app/drivers/"
+        "title": "APK",
+        "url": "https://pixeldrain.com/u/nV6Am3Jd"
       }
     ],
     "The-Sims-2": [
@@ -2696,6 +2691,20 @@
         "type": "other",
         "title": "Arquivos do Jogo",
         "url": "https://www.mediafire.com/file_premium/8l9idjy2d5pr37r/Street_Fighter_X_Tekken_%2528PCSE00005%2529.zip/file"
+      }
+    ],
+    "droid-deck": [
+      {
+        "type": "other",
+        "title": "APK",
+        "url": "https://gitlab.com/droiddeck/DroidDeck/-/releases"
+      }
+    ],
+    "Peanuts-Native": [
+      {
+        "type": "other",
+        "title": "Cherry Native (Fork)",
+        "url": "https://autoridadetech.com.br/2026/12/06/cherry-native-switch-nativo-no-celular-de-forma-facil/"
       }
     ]
   },
