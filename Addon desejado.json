@@ -1,5 +1,5 @@
 {
-  "name": "addon-83-repositório",
+  "name": "addon-83-repositório-build_4",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -193,8 +193,19 @@
     "sonic-unleashed": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/hgdyqptc01hvyy1/Sonic-Unleashed.rar/file"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://www.mediafire.com/file/63ck5ldhh930mrv/UnleashedRecomp-Files.7z/file"
+      },
+      {
+        "type": "mod",
+        "title": {
+          "pt": "Mod para dispositivos de baixo desempenho",
+          "en": "Mod low-end devices"
+        },
+        "url": "https://www.mediafire.com/file/y0ajelq3ql1zhc0/low_end_mod_e4103.zip/file"
       }
     ],
     "Super-Mario-Sunshine": [
@@ -706,7 +717,7 @@
       {
         "type": "other",
         "title": "KEYS",
-        "url": "https://www.mediafire.com/folder/purzakkcjru6g/Keys_Dark_Souls_Remastered"
+        "url": "https://www.mediafire.com/folder/purzakkcjru6g/Keys+Switch"
       }
     ],
     "Castlevania-Curse-of-Darkness": [
@@ -1137,8 +1148,16 @@
     "Call-Of-Duty": [
       {
         "type": "other",
-        "title": "Dados do Jogo",
-        "url": "https://pixeldrain.com/l/YmNGv7ZyFNW7HqkOxndnGwAP-uX58PYQ8a5JvatavBT2w7ElLj6D5O_N1yIRgbKld24EroH5pBUxlzEMHCEYCNVYvglvdtajS6Gd6CAyPUTI0Ojyry0tRtpAHV2hq-3vqG79e4H5Z1BIHEV37WZVyBaobE7iQ"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/u/ZmsdYFQ7"
+      },
+      {
+        "type": "patch",
+        "title": "Tradução PT-BR",
+        "url": "https://www.mediafire.com/file/pbknfod8iph43v5/COD2003+PT-BR.7z/file"
       }
     ],
     "Need-for-Speed-Most-Wanted-PC-Version": [
@@ -1899,8 +1918,13 @@
     "Animal-Crossing": [
       {
         "type": "other",
-        "title": "ISO ROM US",
-        "url": "https://archive.org/download/animal-crossing-usa/Animal%20Crossing%20%28USA%29.iso"
+        "title": "ROM",
+        "url": "https://shty.in/K3SJNf"
+      },
+      {
+        "type": "other",
+        "title": "APK Fork",
+        "url": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-android-arm64.apk"
       }
     ],
     "American-McGee's-Alice-Re-Remaster": [
@@ -1912,24 +1936,24 @@
     ],
     "Animal-Crossing-New-Horizons": [
       {
-        "type": "patch",
-        "title": "DLC",
-        "url": "https://gofile.io/d/5VPsLHa0"
-      },
-      {
         "type": "other",
         "title": "Prod keys",
-        "url": "https://cuttty.com/XlvVH9SKG9"
+        "url": "https://www.mediafire.com/folder/purzakkcjru6g/Keys+Switch"
       },
       {
         "type": "other",
-        "title": "Arquivos em pasta",
-        "url": "https://gofile.io/d/uotj3rJi"
+        "title": "Arquivos intactos",
+        "url": "https://linkcuy.com/download/?id=879"
       },
       {
         "type": "other",
         "title": "Drivers Turnip",
         "url": "https://gamenative.app/drivers/"
+      },
+      {
+        "type": "other",
+        "title": "NXDUMP NSP extractor for EXEFS",
+        "url": "https://github.com/Nycolazs/ACNHRecomp-Importer-Releases/releases/download/v1.0.7/ACNH-Recomp-Importer-android.apk"
       }
     ],
     "ppsspp": [
