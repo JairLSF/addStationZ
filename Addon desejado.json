@@ -1,5 +1,5 @@
 {
-  "name": "meu_repositorio_82-release.son",
+  "name": "addon-83-repositório",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -353,8 +353,8 @@
     "Metal-Guear-Rising": [
       {
         "type": "other",
-        "title": "Arquivos (JOGOS.txt)",
-        "url": "https://www.mediafire.com/file/ikv6fox5x1azxiw/123msj_JSJ$9948dk.rar/file?action=check"
+        "title": "ROM",
+        "url": "https://vikingfile.com/f/yAvJDDYAEN"
       }
     ],
     "prototype": [
@@ -879,8 +879,8 @@
     "zelda-the-minish-cap": [
       {
         "type": "other",
-        "title": "Game",
-        "url": "https://gofile.io/d/sj1VX1"
+        "title": "Game USA",
+        "url": "https://www.mediafire.com/file/nglbp5tmm9a9sft/Legend+of+Zelda,+The+-+The+Minish+Cap+(USA).gba/file"
       }
     ],
     "paper-mario": [
@@ -1771,7 +1771,12 @@
     "Diablo-3": [
       {
         "type": "other",
-        "title": "Atualização",
+        "title": "Tutorial de instalação do jogo pesado",
+        "url": "https://graph.org/diablo3-12-29"
+      },
+      {
+        "type": "other",
+        "title": "Update",
         "url": "https://datadock-host.site/f/uZP4N9Kd"
       },
       {
@@ -1781,7 +1786,7 @@
       },
       {
         "type": "other",
-        "title": "Game",
+        "title": "Game Base",
         "url": "https://drive.dlarchive.my.id/dl/?id=td5kz128306499"
       }
     ],
@@ -2506,6 +2511,13 @@
         "url": "https://www.mediafire.com/file/oif8ts612ywffp4/traducao-bully-pt-br-v0.1.0.zip/file"
       }
     ],
+    "undertale": [
+      {
+        "type": "other",
+        "title": "APK",
+        "url": "https://github.com/MoonSkulleu/underdroid/releases"
+      }
+    ],
     "roblox-studio": [
       {
         "type": "other",
@@ -2663,7 +2675,7 @@
       }
     ]
   },
-  "description": "Arquivos de vários jogos/data files",
+  "description": "Arquivos de vários jogos/ data games",
   "drivers": [
     {
       "title": "Turnip Drivers",
