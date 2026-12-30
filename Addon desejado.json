@@ -1,5 +1,5 @@
 {
-  "name": "addon-83-repositório-build_5",
+  "name": "addon-83-repositório_fix",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -678,15 +678,21 @@
     "gta-vice-city-stories": [
       {
         "type": "other",
-        "title": "Arquivos",
-        "url": "https://www.mediafire.com/file/4frdenz1m6nqt52/VICE_CITY_PSP_V3.rar/file"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/u/Moy4FtDW"
       }
     ],
     "gta-liberty-city-stories": [
       {
         "type": "other",
-        "title": "Jogo traduzido",
-        "url": "https://gofile.io/d/FAd69m"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://www.mediafire.com/file/w5dt5ypfv6r534d/GTA+LCS+PSP+for+Recomp.7z/file"
       }
     ],
     "apotris": [
@@ -973,8 +979,11 @@
     "gta-vice-city-revc": [
       {
         "type": "other",
-        "title": "Jogo traduzido",
-        "url": "https://gofile.io/d/gutoKM"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://gofile.io/d/4CD3cmGR"
       }
     ],
     "god-of-war-chains-of-olympus": [
@@ -1528,7 +1537,7 @@
           "pt": "Jogo",
           "en": "Game"
         },
-        "url": "https://pixeldrain.com/u/Rkgnv2uP"
+        "url": "https://gofile.io/d/gOqIY04W"
       },
       {
         "type": "other",
@@ -1879,7 +1888,7 @@
           "pt": "Arquivos",
           "en": "Files"
         },
-        "url": "https://pixeldrain.com/u/gnR3PVoZ"
+        "url": "https://www.mediafire.com/folder/ly3v3kcw54xfq/GTA+III"
       },
       {
         "type": "other",
