@@ -799,8 +799,11 @@
     "devil-may-cry-3": [
       {
         "type": "other",
-        "title": "Arquivo para execução",
-        "url": "https://shty.in/dmc3"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://gofile.io/d/KSs1bTMP"
       }
     ],
     "pokemon-emerald": [
