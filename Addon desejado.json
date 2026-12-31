@@ -1,5 +1,5 @@
 {
-  "name": "addon-83-repositório_fix",
+  "name": "addon-84-repositório",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -247,8 +247,13 @@
       },
       {
         "type": "other",
-        "title": "Arquivo XCI",
-        "url": "https://romsnsbr.com/rom-de-switch/the-legend-of-zelda-breath-of-the-wild/"
+        "title": "Arquivo NSP",
+        "url": "https://gofile.io/d/jH7xQ6CU"
+      },
+      {
+        "type": "other",
+        "title": "EXEFS ROMFS EXTRACTOR",
+        "url": "https://github.com/klark231/nxdump/releases/download/v1.1.0/NxDump-v1.1.0.apk"
       }
     ],
     "zelda-links-awakening": [
@@ -987,6 +992,11 @@
           "en": "Files"
         },
         "url": "https://gofile.io/d/4CD3cmGR"
+      },
+      {
+        "type": "translation",
+        "title": "Tradução PT-BR",
+        "url": "https://www.mediafire.com/file/7xpqkpobupmpsus/Tradu%25C3%25A7%25C3%25A3o_PT-BR_reVC.7z/file"
       }
     ],
     "god-of-war-chains-of-olympus": [
@@ -1084,6 +1094,16 @@
         "type": "other",
         "title": "Versão Silver: USA",
         "url": "https://romsfun.com/download/pokemon-silver-version-20267/1"
+      },
+      {
+        "type": "other",
+        "title": "Gold",
+        "url": "https://www.mediafire.com/file/u30h3ihuxud6qvn/Pokemon+-+Gold+Version+(USA,+Europe)+(SGB+Enhanced)+(GB+Compatible).gbc/file"
+      },
+      {
+        "type": "other",
+        "title": "Silver",
+        "url": "https://www.mediafire.com/file/qctmhpd9woj99w8/Pokemon+-+Silver+Version+(USA,+Europe)+(SGB+Enhanced)+(GB+Compatible).gbc/file"
       }
     ],
     "pokemon-heartgold-soulsilver": [
@@ -1096,6 +1116,16 @@
         "type": "other",
         "title": "Soulsilver: USA+Dados",
         "url": "https://romsfun.com/download/pokemon-heartgold-soulsilver-2010-8/12"
+      },
+      {
+        "type": "other",
+        "title": "Heartgold",
+        "url": "https://www.mediafire.com/file_premium/5yvaqz5su4kfq2r/Pokemon_-_HeartGold_Version_%2528USA%2529.nds/file"
+      },
+      {
+        "type": "other",
+        "title": "Soulsilver",
+        "url": "https://www.mediafire.com/file_premium/exp6kzzrk9uay7j/Pokemon_-_SoulSilver_Version_%2528USA%2529.nds/file"
       }
     ],
     "Pokémon-Sword-Shield": [
@@ -1383,6 +1413,16 @@
         "type": "other",
         "title": "GREEN: USA E EUROPA",
         "url": "https://romsfun.com/download/pokemon-green-2-49855/4"
+      },
+      {
+        "type": "other",
+        "title": "RED",
+        "url": "https://www.mediafire.com/file/1z4k8qascum3pzi/Pokemon+-+Red+Version+(USA,+Europe)+(SGB+Enhanced).gb/file"
+      },
+      {
+        "type": "other",
+        "title": "Blue",
+        "url": "https://www.mediafire.com/file/ynoajqkl7bh4v8y/Pokemon+-+Blue+Version+(USA,+Europe)+(SGB+Enhanced).zip/file"
       }
     ],
     "nfs-underground-2": [
@@ -1433,6 +1473,11 @@
         "type": "other",
         "title": "Dados do Jogo(USA)",
         "url": "https://romsfun.com/download/pokemon-snap-pocket-monsters-snap-9865/9"
+      },
+      {
+        "type": "other",
+        "title": "Jogo",
+        "url": "https://www.mediafire.com/file/2qo4vhlr6cio1ai/Pokemon+Snap+(USA).z64/file"
       }
     ],
     "Dragon Ball Collection": [
@@ -2542,13 +2587,6 @@
         "url": "https://www.mediafire.com/file/oif8ts612ywffp4/traducao-bully-pt-br-v0.1.0.zip/file"
       }
     ],
-    "undertale": [
-      {
-        "type": "other",
-        "title": "APK",
-        "url": "https://github.com/MoonSkulleu/underdroid/releases"
-      }
-    ],
     "roblox-studio": [
       {
         "type": "other",
@@ -2720,7 +2758,7 @@
       }
     ]
   },
-  "description": "Arquivos de vários jogos/ data games",
+  "description": "Arquivos de vários jogos / data games",
   "drivers": [
     {
       "title": "Turnip Drivers",
@@ -2734,6 +2772,13 @@
     {
       "title": "PanVK mali g57",
       "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver"
+    }
+  ],
+  "mods": [
+    {
+      "title": "Compressão e conversão de ROMs",
+      "url": "https://graph.org/disc-12-31-9",
+      "description": "Os projetos Disc-Compressor e ZCCI-Converter, desenvolvidos por Yorimh, são utilitários Android voltados para a compactação e conversão de imagens de jogos para emuladores diretamente pelo celular."
     }
   ]
 }
