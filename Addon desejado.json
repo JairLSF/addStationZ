@@ -384,7 +384,7 @@
       {
         "type": "other",
         "title": "Arquivos",
-        "url": "https://pixeldrain.com/u/f8ZCps3W"
+        "url": "https://pixeldrain.com/u/2rr121Ph"
       }
     ],
     "persona-5": [
@@ -1752,7 +1752,7 @@
       {
         "type": "other",
         "title": "Arquivos em pasta",
-        "url": "https://shty.in/ta8uA8"
+        "url": "https://gofile.io/d/1osnyjlC"
       },
       {
         "type": "other",
@@ -2248,8 +2248,11 @@
     "Batman-Arkham-City-GOTY": [
       {
         "type": "other",
-        "title": "Game",
-        "url": "https://ankergames.net/game/batman-arkham-city"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://tinyurl.com/bpa53z7z"
       }
     ],
     "Call-of-Duty-Black-Ops-1": [
