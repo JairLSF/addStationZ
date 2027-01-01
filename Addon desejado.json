@@ -1,5 +1,5 @@
 {
-  "name": "addon-84-repositório",
+  "name": "addon-84-repositório_build-1",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -395,8 +395,8 @@
       },
       {
         "type": "other",
-        "title": "Drivers Turnip",
-        "url": "https://gamenative.app/drivers/"
+        "title": "SYAVK Dimensity Driver",
+        "url": "https://github.com/adesyaefull/panvk-kbase-android-g925-release/releases"
       }
     ],
     "Zelda-Twilight Princess": [
@@ -1840,8 +1840,8 @@
       },
       {
         "type": "other",
-        "title": "Drivers Turnip",
-        "url": "https://gamenative.app/drivers/"
+        "title": "SYAVK Dimensity Driver",
+        "url": "https://github.com/adesyaefull/panvk-kbase-android-g925-release/releases"
       }
     ],
     "Diablo-3": [
@@ -2663,6 +2663,11 @@
         "type": "other",
         "title": "ROM",
         "url": "https://gofile.io/d/N2kirFPc"
+      },
+      {
+        "type": "other",
+        "title": "SYAVK Dimensity Driver",
+        "url": "https://github.com/adesyaefull/panvk-kbase-android-g925-release/releases"
       }
     ],
     "the-last-of-us-remastered": [
@@ -2775,6 +2780,12 @@
     {
       "title": "PanVK mali g57",
       "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver"
+    },
+    {
+      "title": "SYAVK Driver",
+      "url": "https://github.com/adesyaefull/panvk-kbase-android-g925-release/releases",
+      "description": "Variante de drivers PANVK",
+      "gpu": "Dimensity"
     }
   ],
   "mods": [
