@@ -2792,11 +2792,11 @@
     {
       "title": "Compressão e conversão de ROMs",
       "url": "https://graph.org/disc-12-31-9",
-      "description": "Os projetos Disc-Compressor e ZCCI-Converter, desenvolvidos por Yorimh, são utilitários Android voltados para a compactação e conversão de imagens de jogos para emuladores diretamente pelo celular."
+      "description": "Compactação e conversão de ROMs de jogos para emuladores diretamente pelo celular."
     },
     {
       "title": "MT MANAGER",
-      "url": "http://mt.cc/download",
+      "url": "https://mt.cc/download",
       "description": "Melhor para extração e compressão de arquivos, inclusive, acesso ao Android/data"
     }
   ]
