@@ -2435,18 +2435,11 @@
     "castlevania-belmonts-curse": [
       {
         "type": "other",
-        "title": "Keys",
-        "url": "https://www.dropbox.com/scl/fi/n95ix5sannlvb7sf0c9qr/ProdKeys.NET-v22.5.0.zip?rlkey=uafkgrfgeyhru8jehobrle265&st=yd7lj2df&dl=1"
-      },
-      {
-        "type": "other",
-        "title": "Base Game",
-        "url": "https://akirabox.com/dZxG5XgBZzVj/file"
-      },
-      {
-        "type": "patch",
-        "title": "Update game",
-        "url": "https://akirabox.to/5pVzNKPwpG7w/file"
+        "title": {
+          "pt": "Arquivos",
+          "en": "Files"
+        },
+        "url": "https://pixeldrain.com/l/47mxawUu"
       }
     ],
     "shinobi-art-of-vengeance": [
