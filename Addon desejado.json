@@ -1,5 +1,5 @@
 {
-  "name": "addon-84-repositório_build-1",
+  "name": "addon-84-repositório_build2",
   "games": {
     "Zelda-Wind-Waker": [
       {
@@ -669,8 +669,8 @@
     "Def-Jam-Fight-for-NY": [
       {
         "type": "other",
-        "title": "Arquivos em pasta",
-        "url": "https://www.mediafire.com/file/gsmvlrkw80guluj/DJFFNY-FullEsp-XBE.rar/file?action=check"
+        "title": "Arquivos do Jogo",
+        "url": "https://www.mediafire.com/file/2zdhfdnstjcc0pf/Def+Jam+-+Fight+for+NY+(USA).7z/file"
       }
     ],
     "Resident-Evil-4-Wii": [
@@ -1205,8 +1205,8 @@
     "Need-for-Speed-Most-Wanted-PC-Version": [
       {
         "type": "other",
-        "title": "Dados do game",
-        "url": "https://vikingfile.com/f/gdIqPlxMkpAKwnal0hGAAdJjyMXGRUeLR04DZHWQtAYaqDkO6buPEGzfjgOPdWzPXZmTOXyOjuYjYVDcWW2qnYFTxMGQ7W5x-eQv9S4FIdivnRTek8FSQM_6zQ0TpcBFD_lXLCQhsZOO0hv-cudWG3IhVHpYSug"
+        "title": "PT-BR Arquivos completos do game",
+        "url": "https://pixeldrain.com/u/JxQ2mLG7"
       }
     ],
     "shovel-knight-treasure-trove": [
@@ -2793,6 +2793,11 @@
       "title": "Compressão e conversão de ROMs",
       "url": "https://graph.org/disc-12-31-9",
       "description": "Os projetos Disc-Compressor e ZCCI-Converter, desenvolvidos por Yorimh, são utilitários Android voltados para a compactação e conversão de imagens de jogos para emuladores diretamente pelo celular."
+    },
+    {
+      "title": "MT MANAGER",
+      "url": "http://mt.cc/download",
+      "description": "Melhor para extração e compressão de arquivos, inclusive, acesso ao Android/data"
     }
   ]
 }
